@@ -1,0 +1,572 @@
+[
+ {
+  "id": "D01",
+  "style": "english",
+  "text": "I am 32 and my gross salary is Rs 12,00,000 a year. No investments and no rent.",
+  "expect": "complete",
+  "input": {
+   "age": 32,
+   "gross_salary": 1200000
+  }
+ },
+ {
+  "id": "D02",
+  "style": "english",
+  "text": "Age 45. Annual gross salary 18.5 lakh. I put 1.5 lakh in PPF and 50,000 in NPS on my own.",
+  "expect": "complete",
+  "input": {
+   "age": 45,
+   "gross_salary": 1850000,
+   "sec80c": 150000,
+   "nps_80ccd1b": 50000
+  }
+ },
+ {
+  "id": "D03",
+  "style": "english",
+  "text": "I'm 28, earn 85,000 gross a month, and pay 9,000 a year for my own health insurance.",
+  "expect": "complete",
+  "input": {
+   "age": 28,
+   "gross_salary": 1020000,
+   "health_self": 9000
+  }
+ },
+ {
+  "id": "D04",
+  "style": "english",
+  "text": "64-year-old, still working. Gross salary 9,60,000 for the year. Health insurance premium for me and my wife is 42,000.",
+  "expect": "complete",
+  "input": {
+   "age": 64,
+   "gross_salary": 960000,
+   "health_self": 42000
+  }
+ },
+ {
+  "id": "D05",
+  "style": "english",
+  "text": "35 years old, gross 24 lakh per annum, basic 10 lakh, HRA received 4 lakh, rent 35,000 per month in Mumbai.",
+  "expect": "complete",
+  "input": {
+   "age": 35,
+   "gross_salary": 2400000,
+   "basic_da": 1000000,
+   "hra_received": 400000,
+   "rent_paid": 420000,
+   "metro": true
+  }
+ },
+ {
+  "id": "D06",
+  "style": "english",
+  "text": "Gross pay is ₹15,00,000 a year, basic ₹6,00,000, HRA ₹2,40,000. I rent in Pune for ₹20,000 a month. I'm 30.",
+  "expect": "complete",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 240000
+  }
+ },
+ {
+  "id": "D07",
+  "style": "english",
+  "text": "I'm 41. Yearly gross salary 32,00,000. Home loan interest on the flat I live in was 2,60,000 and principal repaid was 1,10,000.",
+  "expect": "complete",
+  "input": {
+   "age": 41,
+   "gross_salary": 3200000,
+   "home_loan_interest": 260000,
+   "sec80c": 110000
+  }
+ },
+ {
+  "id": "D08",
+  "style": "english",
+  "text": "Age 52, gross salary 1.1 crore a year, nothing to claim.",
+  "expect": "complete",
+  "input": {
+   "age": 52,
+   "gross_salary": 11000000
+  }
+ },
+ {
+  "id": "D09",
+  "style": "english",
+  "text": "My gross salary is 7,75,000 per year and I am 26. I have no deductions.",
+  "expect": "complete",
+  "input": {
+   "age": 26,
+   "gross_salary": 775000
+  }
+ },
+ {
+  "id": "D10",
+  "style": "english",
+  "text": "38 yrs, 20 lakh gross yearly. ELSS 60k, EPF 90k, parents' health cover 38,000 (both parents are above 65).",
+  "expect": "complete",
+  "input": {
+   "age": 38,
+   "gross_salary": 2000000,
+   "sec80c": 150000,
+   "health_parents": 38000,
+   "parents_senior": true
+  }
+ },
+ {
+  "id": "D11",
+  "style": "english",
+  "text": "I am 81 and get a pension of 11,00,000 a year. No investments.",
+  "expect": "complete",
+  "input": {
+   "age": 81,
+   "gross_salary": 1100000
+  }
+ },
+ {
+  "id": "D12",
+  "style": "english",
+  "text": "Working for FY 2025-26: age 29, gross salary 13,00,000 a year, no deductions.",
+  "expect": "complete",
+  "input": {
+   "fy": "2025-26",
+   "age": 29,
+   "gross_salary": 1300000
+  }
+ },
+ {
+  "id": "D13",
+  "style": "form_like",
+  "text": "age: 47 | gross: 5600000/yr | 80C: 150000 | NPS 80CCD(1B): 50000 | home loan interest: 200000",
+  "expect": "complete",
+  "input": {
+   "age": 47,
+   "gross_salary": 5600000,
+   "sec80c": 150000,
+   "nps_80ccd1b": 50000,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "D14",
+  "style": "english",
+  "text": "I'm 33, gross 62,500 per month, life insurance premium 24,000 a year.",
+  "expect": "complete",
+  "input": {
+   "age": 33,
+   "gross_salary": 750000,
+   "sec80c": 24000
+  }
+ },
+ {
+  "id": "D15",
+  "style": "casual",
+  "text": "hey so im 27, i make 14 lakhs a year gross, living w parents so no rent, nothing invested lol",
+  "expect": "complete",
+  "input": {
+   "age": 27,
+   "gross_salary": 1400000
+  }
+ },
+ {
+  "id": "D16",
+  "style": "casual",
+  "text": "sal 9.5L gross p.a., age 31, lic 30k yearly, mediclaim self 18k",
+  "expect": "complete",
+  "input": {
+   "age": 31,
+   "gross_salary": 950000,
+   "sec80c": 30000,
+   "health_self": 18000
+  }
+ },
+ {
+  "id": "D17",
+  "style": "casual",
+  "text": "36 / gross 21L yearly / ppf 1L / self occupied home loan int 1.8L",
+  "expect": "complete",
+  "input": {
+   "age": 36,
+   "gross_salary": 2100000,
+   "sec80c": 100000,
+   "home_loan_interest": 180000
+  }
+ },
+ {
+  "id": "D18",
+  "style": "english",
+  "text": "Turned 60 this January. Gross salary is 16 lakh a year and I pay 35,000 for my own health insurance.",
+  "expect": "complete",
+  "input": {
+   "age": 60,
+   "gross_salary": 1600000,
+   "health_self": 35000
+  }
+ },
+ {
+  "id": "D19",
+  "style": "casual",
+  "text": "Gross annual salary INR 4,80,000. 23 years old. First job!",
+  "expect": "complete",
+  "input": {
+   "age": 23,
+   "gross_salary": 480000
+  }
+ },
+ {
+  "id": "D20",
+  "style": "english",
+  "text": "I'm 55 with a gross salary of 2.4 crore a year. 80C fully used (1.5 lakh).",
+  "expect": "complete",
+  "input": {
+   "age": 55,
+   "gross_salary": 24000000,
+   "sec80c": 150000
+  }
+ },
+ {
+  "id": "D21",
+  "style": "hinglish",
+  "text": "Meri umar 34 saal hai, gross salary 10 lakh saal ki hai, koi investment nahi, apna ghar hai.",
+  "expect": "complete",
+  "input": {
+   "age": 34,
+   "gross_salary": 1000000
+  }
+ },
+ {
+  "id": "D22",
+  "style": "hinglish",
+  "text": "Main 29 ka hoon, har mahine 70,000 gross milta hai. PPF mein saal ka 50,000 daalta hoon.",
+  "expect": "complete",
+  "input": {
+   "age": 29,
+   "gross_salary": 840000,
+   "sec80c": 50000
+  }
+ },
+ {
+  "id": "D23",
+  "style": "hinglish",
+  "text": "Age 40, gross salary 25 lakh saalana, ghar ke loan ka byaaj 2 lakh diya, usi ghar mein rehte hain.",
+  "expect": "complete",
+  "input": {
+   "age": 40,
+   "gross_salary": 2500000,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "D24",
+  "style": "hinglish",
+  "text": "Papa 70 saal ke hain, unka health insurance 45,000 main bharta hoon. Meri age 37, gross salary 17 lakh per year.",
+  "expect": "complete",
+  "input": {
+   "age": 37,
+   "gross_salary": 1700000,
+   "health_parents": 45000,
+   "parents_senior": true
+  }
+ },
+ {
+  "id": "D25",
+  "style": "hinglish",
+  "text": "Umar 31, gross 18 lakh saal ka, basic 8 lakh, HRA 3 lakh, Delhi mein 28,000 mahina kiraya deta hoon.",
+  "expect": "complete",
+  "input": {
+   "age": 31,
+   "gross_salary": 1800000,
+   "basic_da": 800000,
+   "hra_received": 300000,
+   "rent_paid": 336000,
+   "metro": true
+  }
+ },
+ {
+  "id": "D26",
+  "style": "hinglish",
+  "text": "Bangalore mein rehta hoon, kiraya 25,000 per month. Gross 16 lakh yearly, basic 6.4 lakh, HRA 2.56 lakh. Umar 28.",
+  "expect": "complete",
+  "input": {
+   "age": 28,
+   "gross_salary": 1600000,
+   "basic_da": 640000,
+   "hra_received": 256000,
+   "rent_paid": 300000
+  }
+ },
+ {
+  "id": "D27",
+  "style": "hinglish",
+  "text": "Meri salary pachaas hazaar mahina gross hai, umar pachees saal, koi bachat nahi.",
+  "expect": "complete",
+  "input": {
+   "age": 25,
+   "gross_salary": 600000
+  }
+ },
+ {
+  "id": "D28",
+  "style": "hinglish",
+  "text": "Gross pandrah lakh saalana, umar 44, NPS mein khud se 50 hazaar, 80C poora 1.5 lakh.",
+  "expect": "complete",
+  "input": {
+   "age": 44,
+   "gross_salary": 1500000,
+   "nps_80ccd1b": 50000,
+   "sec80c": 150000
+  }
+ },
+ {
+  "id": "D29",
+  "style": "hinglish",
+  "text": "Mummy ki mediclaim 22,000, wo 58 ki hain. Main 30 ka, gross 11 lakh saal ka.",
+  "expect": "complete",
+  "input": {
+   "age": 30,
+   "gross_salary": 1100000,
+   "health_parents": 22000
+  }
+ },
+ {
+  "id": "D30",
+  "style": "hinglish",
+  "text": "FY 2025-26 ke liye batao: umar 39, gross 26 lakh saalana, kuch claim nahi karna.",
+  "expect": "complete",
+  "input": {
+   "fy": "2025-26",
+   "age": 39,
+   "gross_salary": 2600000
+  }
+ },
+ {
+  "id": "D31",
+  "style": "hinglish",
+  "text": "Retired hoon, 67 saal, pension 8.4 lakh saal ki, apna health insurance 48,000.",
+  "expect": "complete",
+  "input": {
+   "age": 67,
+   "gross_salary": 840000,
+   "health_self": 48000
+  }
+ },
+ {
+  "id": "D32",
+  "style": "hinglish",
+  "text": "Umar 50 saal, gross salary 55 lakh saalana, LIC aur PF milake 1.5 lakh.",
+  "expect": "complete",
+  "input": {
+   "age": 50,
+   "gross_salary": 5500000,
+   "sec80c": 150000
+  }
+ },
+ {
+  "id": "D33",
+  "style": "incomplete",
+  "text": "How much tax on 15 lakh?",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "age"
+   ]
+  ]
+ },
+ {
+  "id": "D34",
+  "style": "incomplete",
+  "text": "I'm 29 and I pay rent of 22,000 a month in Chennai. Gross salary 13 lakh a year. How much can I save?",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "basic_da"
+   ],
+   [
+    "hra_received"
+   ]
+  ]
+ },
+ {
+  "id": "D35",
+  "style": "incomplete",
+  "text": "My salary is 60,000. Age 33.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "gross_salary"
+   ]
+  ]
+ },
+ {
+  "id": "D36",
+  "style": "incomplete",
+  "text": "CTC 22 LPA, age 30, which regime is better?",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "gross_salary"
+   ]
+  ]
+ },
+ {
+  "id": "D37",
+  "style": "incomplete",
+  "text": "I am 42 with a home loan and some insurance. Gross 19 lakh per year.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "home_loan_interest"
+   ]
+  ]
+ },
+ {
+  "id": "D38",
+  "style": "incomplete",
+  "text": "Gross 18 lakh a year, basic 60,000, HRA 24,000, rent 30,000 a month in Delhi. Age 33.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "basic_da"
+   ],
+   [
+    "hra_received"
+   ]
+  ]
+ },
+ {
+  "id": "D39",
+  "style": "incomplete",
+  "text": "Meri umar 35 hai, tax kitna lagega?",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "gross_salary"
+   ]
+  ]
+ },
+ {
+  "id": "D40",
+  "style": "incomplete",
+  "text": "Gross 17 lakh saalana, umar 32, HRA milta hai 3 lakh, basic 7 lakh, rent 30,000 mahina.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "metro"
+   ]
+  ]
+ },
+ {
+  "id": "D41",
+  "style": "incomplete",
+  "text": "Age 46, gross 21 lakh a year. I pay 40,000 a year for my parents' health insurance.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "parents_senior"
+   ]
+  ]
+ },
+ {
+  "id": "D42",
+  "style": "incomplete",
+  "text": "I'm a senior citizen with 14 lakh gross pension a year.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "age"
+   ]
+  ]
+ },
+ {
+  "id": "D43",
+  "style": "contradictory",
+  "text": "I'm 35, gross salary 12 lakh a year, that's 1.5 lakh a month.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "gross_salary"
+   ]
+  ]
+ },
+ {
+  "id": "D44",
+  "style": "contradictory",
+  "text": "I am 28 years old, born in 1975. Gross salary 10 lakh a year.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "age"
+   ]
+  ]
+ },
+ {
+  "id": "D45",
+  "style": "contradictory",
+  "text": "Gross 9 lakh a year, basic 7 lakh, HRA 4 lakh, rent 20,000 a month in Kolkata, age 34.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "gross_salary",
+    "basic_da",
+    "hra_received"
+   ]
+  ]
+ },
+ {
+  "id": "D46",
+  "style": "contradictory",
+  "text": "I live in my own house and pay rent of 25,000 a month for it in Delhi. Age 39, gross 20 lakh a year, basic 8 lakh, HRA 3 lakh.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "rent_paid",
+    "hra_received"
+   ]
+  ]
+ },
+ {
+  "id": "D47",
+  "style": "contradictory",
+  "text": "Umar 45, gross 30 lakh saal ka. Home loan ka interest 2 lakh hai, lekin maine koi loan nahi liya.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "home_loan_interest"
+   ]
+  ]
+ },
+ {
+  "id": "D48",
+  "style": "contradictory",
+  "text": "My father is 52 and a senior citizen. I pay 36,000 for his health insurance. I'm 26, gross 8 lakh a year.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "parents_senior"
+   ]
+  ]
+ },
+ {
+  "id": "D49",
+  "style": "contradictory",
+  "text": "Gross salary 16 lakh a year, no investments, PPF 1 lakh this year. Age 37.",
+  "expect": "ask",
+  "ask_about": [
+   [
+    "sec80c"
+   ]
+  ]
+ },
+ {
+  "id": "D50",
+  "style": "self_correction",
+  "text": "I'm 31. I earn 11 lakh gross a year, actually no, 1.1 crore. No deductions.",
+  "expect": "complete",
+  "input": {
+   "age": 31,
+   "gross_salary": 11000000
+  }
+ }
+]

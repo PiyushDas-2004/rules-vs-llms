@@ -1,0 +1,87 @@
+{
+ "a_hand_rules": {
+  "complete change": {
+   "wrong": 0,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 0,
+   "largest_undercharge": 0
+  },
+  "nothing updated": {
+   "wrong": 191,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 143000,
+   "largest_undercharge": 0
+  },
+  "Budget exactly as enacted in March 2025 (standard deduction not carried over)": {
+   "wrong": 155,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 26000,
+   "largest_undercharge": 0
+  },
+  "rebate updated, slabs forgotten": {
+   "wrong": 149,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 143000,
+   "largest_undercharge": 0
+  },
+  "new 25% slab missed": {
+   "wrong": 90,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 0,
+   "largest_undercharge": 26000
+  },
+  "slabs updated, rebate forgotten": {
+   "wrong": 46,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 62400,
+   "largest_undercharge": 0
+  },
+  "rebate amount updated, 12 lakh limit forgotten": {
+   "wrong": 46,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 62400,
+   "largest_undercharge": 0
+  },
+  "12 lakh limit updated, 60,000 amount forgotten": {
+   "wrong": 19,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 36400,
+   "largest_undercharge": 0
+  },
+  "marginal relief left out (as on the department's help page)": {
+   "wrong": 8,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 62311,
+   "largest_undercharge": 0
+  }
+ },
+ "b_llm_query_time": {
+  "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+ },
+ "c_llm_compiled": {
+  "not_run": "No module named 'project_a.llm.compiled.fy2024_25'"
+ },
+ "effort": {
+  "seconds_to_recheck_all_cases": 0.04,
+  "a_lines_changed": 16,
+  "b_lines_changed": 9
+ }
+}

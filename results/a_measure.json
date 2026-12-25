@@ -1,0 +1,298 @@
+{
+ "2024-25": {
+  "a_hand_rules": {
+   "cases": 232,
+   "exact": 232,
+   "exact_95": [
+    0.9837,
+    1.0
+   ],
+   "crashed": 0,
+   "identical_over_10_runs": true,
+   "median_ms": 0.144,
+   "usd_per_1000": 3.449916196750634e-06,
+   "traceable": 232
+  },
+  "b_llm_query_time": {
+   "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+  },
+  "c_compiled_raw": {
+   "not_run": "No module named 'project_a.llm.compiled.raw'"
+  },
+  "c_compiled_reviewed": {
+   "not_run": "No module named 'project_a.llm.compiled.fy2024_25'"
+  },
+  "a_versus_c": {
+   "not_run": "No module named 'project_a.llm.compiled.fy2024_25'"
+  }
+ },
+ "2025-26": {
+  "a_hand_rules": {
+   "cases": 232,
+   "exact": 232,
+   "exact_95": [
+    0.9837,
+    1.0
+   ],
+   "crashed": 0,
+   "identical_over_10_runs": true,
+   "median_ms": 0.166,
+   "usd_per_1000": 4.412212651861892e-06,
+   "traceable": 232
+  },
+  "b_llm_query_time": {
+   "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+  },
+  "c_compiled_raw": {
+   "not_run": "No module named 'project_a.llm.compiled.raw'"
+  },
+  "c_compiled_reviewed": {
+   "not_run": "No module named 'project_a.llm.compiled.fy2025_26'"
+  },
+  "a_versus_c": {
+   "not_run": "No module named 'project_a.llm.compiled.fy2025_26'"
+  }
+ },
+ "stronger_model": {
+  "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+ },
+ "repeats": {
+  "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+ },
+ "parsers": [
+  {
+   "parser": "rules only",
+   "complete_right": 24,
+   "complete_of": 33,
+   "ask_right": 8,
+   "ask_of": 17,
+   "right_95": [
+    0.5014,
+    0.7586
+   ],
+   "wrong_with_no_question": 12,
+   "by_style": {
+    "english": [
+     11,
+     15
+    ],
+    "form_like": [
+     1,
+     1
+    ],
+    "casual": [
+     3,
+     4
+    ],
+    "hinglish": [
+     9,
+     12
+    ],
+    "incomplete": [
+     7,
+     10
+    ],
+    "contradictory": [
+     1,
+     7
+    ],
+    "self_correction": [
+     0,
+     1
+    ]
+   },
+   "missed": [
+    {
+     "id": "D01",
+     "style": "english",
+     "got": {
+      "questions": {
+       "age": "How old are you? The old-regime slabs depend on whether you are under 60, 60 to 79, or 80 and over."
+      }
+     }
+    },
+    {
+     "id": "D04",
+     "style": "english",
+     "got": {
+      "input": {
+       "age": 64,
+       "gross_salary": 960000
+      }
+     }
+    },
+    {
+     "id": "D09",
+     "style": "english",
+     "got": {
+      "questions": {
+       "age": "How old are you? The old-regime slabs depend on whether you are under 60, 60 to 79, or 80 and over."
+      }
+     }
+    },
+    {
+     "id": "D11",
+     "style": "english",
+     "got": {
+      "questions": {
+       "age": "How old are you? The old-regime slabs depend on whether you are under 60, 60 to 79, or 80 and over."
+      }
+     }
+    },
+    {
+     "id": "D17",
+     "style": "casual",
+     "got": {
+      "questions": {
+       "age": "How old are you? The old-regime slabs depend on whether you are under 60, 60 to 79, or 80 and over."
+      }
+     }
+    },
+    {
+     "id": "D24",
+     "style": "hinglish",
+     "got": {
+      "input": {
+       "age": 37,
+       "gross_salary": 1700000,
+       "health_self": 45000,
+       "parents_senior": true
+      }
+     }
+    },
+    {
+     "id": "D27",
+     "style": "hinglish",
+     "got": {
+      "questions": {
+       "age": "How old are you? The old-regime slabs depend on whether you are under 60, 60 to 79, or 80 and over."
+      }
+     }
+    },
+    {
+     "id": "D32",
+     "style": "hinglish",
+     "got": {
+      "input": {
+       "age": 50,
+       "gross_salary": 5500000
+      }
+     }
+    },
+    {
+     "id": "D37",
+     "style": "incomplete",
+     "got": {
+      "questions": {
+       "age": "How old are you? The old-regime slabs depend on whether you are under 60, 60 to 79, or 80 and over."
+      }
+     }
+    },
+    {
+     "id": "D38",
+     "style": "incomplete",
+     "got": {
+      "input": {
+       "age": 33,
+       "gross_salary": 1800000,
+       "basic_da": 60000,
+       "hra_received": 24000,
+       "rent_paid": 360000,
+       "metro": true
+      }
+     }
+    },
+    {
+     "id": "D41",
+     "style": "incomplete",
+     "got": {
+      "input": {
+       "age": 46,
+       "gross_salary": 2100000,
+       "health_parents": 40000
+      }
+     }
+    },
+    {
+     "id": "D43",
+     "style": "contradictory",
+     "got": {
+      "input": {
+       "age": 35,
+       "gross_salary": 1200000
+      }
+     }
+    },
+    {
+     "id": "D44",
+     "style": "contradictory",
+     "got": {
+      "input": {
+       "age": 28,
+       "gross_salary": 1000000
+      }
+     }
+    },
+    {
+     "id": "D46",
+     "style": "contradictory",
+     "got": {
+      "input": {
+       "age": 39,
+       "gross_salary": 2000000,
+       "basic_da": 800000,
+       "hra_received": 300000,
+       "rent_paid": 300000
+      }
+     }
+    },
+    {
+     "id": "D47",
+     "style": "contradictory",
+     "got": {
+      "input": {
+       "age": 45,
+       "gross_salary": 3000000,
+       "home_loan_interest": 200000
+      }
+     }
+    },
+    {
+     "id": "D48",
+     "style": "contradictory",
+     "got": {
+      "input": {
+       "age": 26,
+       "gross_salary": 800000,
+       "health_self": 36000
+      }
+     }
+    },
+    {
+     "id": "D49",
+     "style": "contradictory",
+     "got": {
+      "input": {
+       "age": 37,
+       "gross_salary": 1600000,
+       "sec80c": 100000
+      }
+     }
+    },
+    {
+     "id": "D50",
+     "style": "self_correction",
+     "got": {
+      "input": {
+       "age": 31,
+       "gross_salary": 1100000
+      }
+     }
+    }
+   ]
+  },
+  {
+   "not_run": "a_parser: response not saved and GEMINI_API_KEY is empty in .env"
+  }
+ ]
+}

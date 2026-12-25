@@ -1,0 +1,555 @@
+{
+ "rows_per_batch": 2000,
+ "injected_rate": 0.02,
+ "rules": {
+  "column_missing": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": null,
+   "clarity": 2.55,
+   "example_alert": "expected columns are missing: ['latitude']; unexpected columns: ['lat']",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 259404,
+   "usd_per_million_rows": 5.3541537096146896e-05
+  },
+  "type_change": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": null,
+   "clarity": 3.0,
+   "example_alert": "incident_zip should be text but is a number, for example 11236.0; 99% of incident_zip holds values never seen there, for example '11226.0'; normally under 20%",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 50122,
+   "usd_per_million_rows": 0.000277101649752382
+  },
+  "date_format_switch": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 3.0,
+   "example_alert": "1196 rows: created_date should look like 2023-07-01T09:30:00.000. For example row 804: created_date = 07/01/2023 11:38:44 PM",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 355305,
+   "usd_per_million_rows": 3.909004626697877e-05
+  },
+  "swapped_coordinates": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 3.0,
+   "example_alert": "40 rows: latitude and longitude should lie inside New York City (about 40.7, -73.9); swapped, missing a minus sign or in another unit. For example row 168: latitude = -73.96741649342442, longitude = 40.63197615710564",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 985008,
+   "usd_per_million_rows": 1.410028029101174e-05
+  },
+  "exact_duplicate": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 3.0,
+   "example_alert": "40 rows: unique_key should be unique, but an earlier row has the same one. For example row 111: unique_key = 58080017",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 9206408,
+   "usd_per_million_rows": 1.5086110553528466e-06
+  },
+  "near_duplicate": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 0.733947544767829,
+   "clean_batches": 80,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.9542,
+    1.0
+   ],
+   "false_alarm_rows": 0.00745,
+   "clarity": 1.75,
+   "example_alert": "47 rows: same complaint and address within 10 minutes of another request. For example row 21: incident_address = 351 WEST   38 STREET , created_date = 2023-07-03T09:13:02.000",
+   "alert_rate_on_raw_batches": 1.0,
+   "rows_per_second": 52855,
+   "usd_per_million_rows": 0.0002627734157390765
+  },
+  "null_spike": {
+   "bad_batches": 40,
+   "batch_detection": 0.9,
+   "batch_detection_95": [
+    0.7695,
+    0.9604
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0625,
+   "false_alarm_batches_95": [
+    0.027,
+    0.1381
+   ],
+   "false_alarm_rows": null,
+   "clarity": 3.0,
+   "example_alert": "NYPD.incident_zip is 33% blank; it should be under 20%",
+   "alert_rate_on_raw_batches": 0.9375,
+   "rows_per_second": 168194,
+   "usd_per_million_rows": 8.25766013584842e-05
+  },
+  "closed_before_created": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 3.0,
+   "example_alert": "40 rows: closed_date should not be before created_date, and neither should be in the future. For example row 29: created_date = 2023-07-01T00:25:45.000, closed_date = 2023-06-30T18:51:14.000",
+   "alert_rate_on_raw_batches": 0.4125,
+   "rows_per_second": 265258,
+   "usd_per_million_rows": 5.235992463521888e-05
+  },
+  "zip_borough_mismatch": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 0.999390243902439,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0125,
+   "false_alarm_batches_95": [
+    0.0022,
+    0.0675
+   ],
+   "false_alarm_rows": 6.25e-06,
+   "clarity": 3.0,
+   "example_alert": "40 rows: incident_zip should lie in the stated borough, but belongs to another or is not a city ZIP. For example row 200: incident_zip = 10305, borough = MANHATTAN",
+   "alert_rate_on_raw_batches": 0.0125,
+   "rows_per_second": 103075,
+   "usd_per_million_rows": 0.0001347454658150753
+  },
+  "complaint_descriptor_mismatch": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 0.8133453357513997,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.9875,
+   "false_alarm_batches_95": [
+    0.9325,
+    0.9978
+   ],
+   "false_alarm_rows": 0.005325,
+   "clarity": 2.0,
+   "example_alert": "40 rows: descriptor never seen with this complaint_type before. For example row 65: complaint_type = Noise - Residential, descriptor = Multiple Street Lights Out",
+   "alert_rate_on_raw_batches": 0.9875,
+   "rows_per_second": 94729,
+   "usd_per_million_rows": 0.00014661707490725004
+  },
+  "resolution_contradicts_status": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 0.654375,
+   "row_precision": 0.9972898127549129,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.05,
+   "false_alarm_batches_95": [
+    0.0196,
+    0.1216
+   ],
+   "false_alarm_rows": 2.5e-05,
+   "clarity": 3.0,
+   "example_alert": "25 rows: resolution_description should agree with status. For example row 268: status = Closed, resolution_description = The Department of Environmental Protection has inspected your complain",
+   "alert_rate_on_raw_batches": 0.8125,
+   "rows_per_second": 224241,
+   "usd_per_million_rows": 6.19373303226836e-05
+  },
+  "personal_data": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 0.66375,
+   "row_precision": 0.9854661297546509,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.2875,
+   "false_alarm_batches_95": [
+    0.1999,
+    0.3946
+   ],
+   "false_alarm_rows": 0.00018125,
+   "clarity": 3.0,
+   "example_alert": "27 rows: resolution_description should hold no phone, email or titled name except the city's own (values hidden)",
+   "alert_rate_on_raw_batches": 0.2625,
+   "rows_per_second": 127606,
+   "usd_per_million_rows": 0.00010884197364456914
+  }
+ },
+ "stats": {
+  "column_missing": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": null,
+   "clarity": 2.1,
+   "example_alert": "latitude is gone; lat looks like its usual content",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 31057830,
+   "usd_per_million_rows": 4.47194439820454e-07
+  },
+  "type_change": {
+   "bad_batches": 40,
+   "batch_detection": 0.275,
+   "batch_detection_95": [
+    0.1611,
+    0.4284
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": null,
+   "clarity": 3.0,
+   "example_alert": "incident_zip no longer looks as it usually does (drift 23), for example np.float64(11236.0)",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 5355,
+   "usd_per_million_rows": 0.002593630044610437
+  },
+  "date_format_switch": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 2.0,
+   "example_alert": "1196 rows: created_date has a character pattern not seen before. For example row 804: created_date = 07/01/2023 11:38:44 PM",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 158149,
+   "usd_per_million_rows": 8.782154100809294e-05
+  },
+  "swapped_coordinates": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 3.0,
+   "example_alert": "40 rows: coordinates are more than 10 standard deviations from normal. For example row 168: latitude = -73.96741649342442, longitude = 40.63197615710564",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 1630353,
+   "usd_per_million_rows": 8.518945828841294e-06
+  },
+  "exact_duplicate": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 2.0,
+   "example_alert": "40 rows: text similarity above 0.93 with the same key and time. For example row 111: unique_key = 58080017",
+   "alert_rate_on_raw_batches": 0.0,
+   "rows_per_second": 6349,
+   "usd_per_million_rows": 0.002187571096060622
+  },
+  "near_duplicate": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 0.5077334254939259,
+   "clean_batches": 80,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.9542,
+    1.0
+   ],
+   "false_alarm_rows": 0.02035625,
+   "clarity": 1.475,
+   "example_alert": "71 rows: text similarity above 0.93 within 30 minutes of another request. For example row 21: incident_address = 351 WEST   38 STREET , created_date = 2023-07-03T09:13:02.000",
+   "alert_rate_on_raw_batches": 1.0,
+   "rows_per_second": 6207,
+   "usd_per_million_rows": 0.0022376170273705315
+  },
+  "null_spike": {
+   "bad_batches": 40,
+   "batch_detection": 0.975,
+   "batch_detection_95": [
+    0.8712,
+    0.9956
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.1125,
+   "false_alarm_batches_95": [
+    0.0603,
+    0.2002
+   ],
+   "false_alarm_rows": null,
+   "clarity": 3.0,
+   "example_alert": "NYPD.incident_zip is 33% blank, usually 0.5%",
+   "alert_rate_on_raw_batches": 0.925,
+   "rows_per_second": 62395,
+   "usd_per_million_rows": 0.00022259618381102479
+  },
+  "closed_before_created": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.0458
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 3.0,
+   "example_alert": "40 rows: time from created_date to closed_date is unusually short (normal: over 0.00 hours). For example row 29: created_date = 2023-07-01T00:25:45.000, closed_date = 2023-06-30T18:51:14.000",
+   "alert_rate_on_raw_batches": 0.4125,
+   "rows_per_second": 290474,
+   "usd_per_million_rows": 4.781456821914832e-05
+  },
+  "zip_borough_mismatch": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 0.725625,
+   "row_precision": 0.9990384615384615,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.0375,
+   "false_alarm_batches_95": [
+    0.0128,
+    0.1045
+   ],
+   "false_alarm_rows": 1.875e-05,
+   "clarity": 3.0,
+   "example_alert": "32 rows: location is over 5 km from the usual centre of its incident_zip. For example row 200: incident_zip = 10305, latitude = 40.865067808083, longitude = -73.92515390186034",
+   "alert_rate_on_raw_batches": 0.0375,
+   "rows_per_second": 976977,
+   "usd_per_million_rows": 1.4216188189577532e-05
+  },
+  "complaint_descriptor_mismatch": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 0.9487500000000001,
+   "row_precision": 0.9986664295874823,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.05,
+   "false_alarm_batches_95": [
+    0.0196,
+    0.1216
+   ],
+   "false_alarm_rows": 2.5e-05,
+   "clarity": 3.0,
+   "example_alert": "38 rows: complaint_type and descriptor are both common, but normally never together. For example row 65: complaint_type = Noise - Residential, descriptor = Multiple Street Lights Out",
+   "alert_rate_on_raw_batches": 0.05,
+   "rows_per_second": 144803,
+   "usd_per_million_rows": 9.591575374052257e-05
+  },
+  "resolution_contradicts_status": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 0.5731249999999999,
+   "row_precision": 0.2613737787958259,
+   "clean_batches": 80,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.9542,
+    1.0
+   ],
+   "false_alarm_rows": 0.040925,
+   "clarity": 3.0,
+   "example_alert": "64 rows: resolution_description is worded as normal for the opposite status. For example row 30: status = Closed, resolution_description = Service Request status for this request is available on the Department",
+   "alert_rate_on_raw_batches": 1.0,
+   "rows_per_second": 85226,
+   "usd_per_million_rows": 0.0001629653965795519
+  },
+  "personal_data": {
+   "bad_batches": 40,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.9124,
+    1.0
+   ],
+   "row_recall": 0.8225,
+   "row_precision": 0.9848845513258512,
+   "clean_batches": 80,
+   "false_alarm_batches": 0.35,
+   "false_alarm_batches_95": [
+    0.2545,
+    0.4592
+   ],
+   "false_alarm_rows": 0.0002125,
+   "clarity": 2.0,
+   "example_alert": "32 rows: resolution_description has names or numbers never seen in it before (values hidden)",
+   "alert_rate_on_raw_batches": 0.325,
+   "rows_per_second": 244851,
+   "usd_per_million_rows": 5.67238397592368e-05
+  }
+ },
+ "isolation_forest": {
+  "bad_batches": 40,
+  "batch_detection": 0.0,
+  "batch_detection_95": [
+   0.0,
+   0.0876
+  ],
+  "row_recall": 0.00875,
+  "row_precision": 0.1521768707482993,
+  "clean_batches": 80,
+  "false_alarm_batches": 0.825,
+  "false_alarm_batches_95": [
+   0.7274,
+   0.8928
+  ],
+  "false_alarm_rows": 0.0010875,
+  "clarity": null,
+  "example_alert": ""
+ }
+}

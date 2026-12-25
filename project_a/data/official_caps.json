@@ -1,0 +1,25 @@
+{
+ "source": "https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calculator, AY 2025-26, old regime, salary 18,00,000, read 25 Dec 2026",
+ "meaning": "taxable income shown with the claim exactly at the cap, and with one rupee more (the page then drops the whole claim)",
+ "sec80c": {
+  "cap": 150000,
+  "at_cap": 1600000,
+  "one_rupee_over": 1750000
+ },
+ "nps_80ccd1b": {
+  "cap": 50000,
+  "at_cap": 1700000,
+  "one_rupee_over": 1750000
+ },
+ "home_loan_interest": {
+  "cap": 200000,
+  "at_cap": 1550000,
+  "one_rupee_over": 1750000
+ },
+ "sec80d_total": {
+  "cap": 100000,
+  "at_cap": 1650000,
+  "one_rupee_over": 1750000,
+  "note": "The page checks only the 1,00,000 ceiling, not the 25,000 / 50,000 split by age. That split rests on the text of s.80D(2)."
+ }
+}

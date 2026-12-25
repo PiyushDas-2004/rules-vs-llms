@@ -1,0 +1,49 @@
+# Hand-written rules for FY 2024-25 (AY 2025-26), salaried resident individuals.
+# Every number carries the clause it comes from, so each rupee can be traced.
+fy: "2024-25"
+ay: "2025-26"
+sources:
+  tax_rates: https://wm.incometaxindia.gov.in/w/tax-rates%E2%80%8B
+  salary_deductions: https://wm.incometaxindia.gov.in/w/deductions/allowances-allowed-to-a-salaried-employee
+  rebate_text: https://www.incometax.gov.in/iec/foportal/help/new-tax-vs-old-tax-regime-faqs
+  # Gazette copies of the Acts. The Finance Act passed in 2025 sets the final rates for AY 2025-26;
+  # the one passed in 2024 (Part III) set the same rates for salary TDS during the year.
+  finance_no2_act_2024: https://egazette.gov.in/WriteReadData/2024/256436.pdf
+  finance_act_2025: https://egazette.gov.in/WriteReadData/2025/262125.pdf
+regimes:
+  old:
+    standard_deduction: {amount: 50000, clause: "s.16(ia)"}
+    allows_exemptions_and_deductions: true
+    slabs_clause: "Finance Act 2025, First Schedule, Part I, Paragraph A"
+    slabs:                      # [lower limit, rate %]; the rate applies above the limit
+      below_60:  [[0, 0], [250000, 5], [500000, 20], [1000000, 30]]
+      senior:    [[0, 0], [300000, 5], [500000, 20], [1000000, 30]]
+      super_senior: [[0, 0], [500000, 20], [1000000, 30]]
+    rebate: {income_limit: 500000, max_rebate: 12500, marginal_relief: false, clause: "s.87A"}
+    surcharge:
+      clause: "Finance Act 2025, First Schedule, Part I, Paragraph A, surcharge"
+      bands: [[5000000, 10], [10000000, 15], [20000000, 25], [50000000, 37]]
+  new:
+    standard_deduction: {amount: 75000, clause: "s.16(ia), proviso (added by Finance (No. 2) Act 2024, s.10)"}
+    allows_exemptions_and_deductions: false
+    slabs_clause: "s.115BAC(1A)(ii)"
+    slabs:
+      all_ages: [[0, 0], [300000, 5], [700000, 10], [1000000, 15], [1200000, 20], [1500000, 30]]
+    rebate: {income_limit: 700000, max_rebate: 25000, marginal_relief: true, clause: "s.87A, first proviso, clauses (a) and (b)"}
+    surcharge:
+      clause: "Finance Act 2025, s.2(3), provisos on s.115BAC(1A), surcharge"
+      bands: [[5000000, 10], [10000000, 15], [20000000, 25]]
+cess: {rate: 4, clause: "Finance Act 2025, s.2(11), Health and Education Cess"}
+hra:
+  clause: "s.10(13A) with Rule 2A"
+  rent_less_percent_of_salary: 10
+  metro_percent: 50
+  non_metro_percent: 40
+  metro_cities: [delhi, mumbai, kolkata, chennai]
+deductions:
+  sec80c: {cap: 150000, clause: "s.80C with s.80CCE"}
+  nps_80ccd1b: {cap: 50000, clause: "s.80CCD(1B)"}
+  health_self: {cap: 25000, senior_cap: 50000, clause: "s.80D(2)(a)"}
+  health_parents: {cap: 25000, senior_cap: 50000, clause: "s.80D(2)(b)"}
+home_loan_interest: {cap: 200000, clause: "s.24(b), self-occupied, with s.71(3A)"}
+rounding: {income_clause: "s.288A", tax_clause: "s.288B", nearest: 10}

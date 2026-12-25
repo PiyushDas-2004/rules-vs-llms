@@ -1,0 +1,271 @@
+{
+ "batches_per_style": 10,
+ "version_1": "ee443a84cde557fe",
+ "styles": {
+  "header_has_a_trailing_space": {
+   "kind": "column_missing",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "column_is_there_but_empty": {
+   "kind": "column_missing",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "two_columns_changed_places": {
+   "kind": "column_missing",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "decimal_comma": {
+   "kind": "type_change",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "ids_in_scientific_notation": {
+   "kind": "type_change",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "words_became_codes": {
+   "kind": "type_change",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "epoch_milliseconds": {
+   "kind": "date_format_switch",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "day_and_month_changed_places": {
+   "kind": "date_format_switch",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "clock_moved_five_hours": {
+   "kind": "date_format_switch",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 0.0,
+   "stats v2": 0.0
+  },
+  "longitude_lost_its_minus": {
+   "kind": "swapped_coordinates",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "both_coordinates_zero": {
+   "kind": "swapped_coordinates",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "coordinates_in_feet": {
+   "kind": "swapped_coordinates",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "a_block_was_sent_twice": {
+   "kind": "exact_duplicate",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "same_key_other_letter_case": {
+   "kind": "exact_duplicate",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "rows_from_an_earlier_batch": {
+   "kind": "exact_duplicate",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 0.0,
+   "stats v2": 0.0
+  },
+  "house_number_typo": {
+   "kind": "near_duplicate",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "repeated_25_minutes_later": {
+   "kind": "near_duplicate",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 0.0,
+   "stats v2": 1.0
+  },
+  "compass_and_road_shortened": {
+   "kind": "near_duplicate",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "blanks_written_as_na": {
+   "kind": "null_spike",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "blanks_in_an_unwatched_column": {
+   "kind": "null_spike",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 0.0,
+   "stats v2": 1.0
+  },
+  "small_spike_in_every_agency": {
+   "kind": "null_spike",
+   "rules": 0.2,
+   "stats": 1.0,
+   "rules v2": 0.2,
+   "stats v2": 1.0
+  },
+  "closed_in_1900": {
+   "kind": "closed_before_created",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "created_in_the_future": {
+   "kind": "closed_before_created",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "closed_years_later_by_a_typo": {
+   "kind": "closed_before_created",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "borough_wrong_and_zip_right": {
+   "kind": "zip_borough_mismatch",
+   "rules": 1.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "zip_from_another_state": {
+   "kind": "zip_borough_mismatch",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "zip_digits_transposed": {
+   "kind": "zip_borough_mismatch",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "junk_descriptor": {
+   "kind": "complaint_descriptor_mismatch",
+   "rules": 1.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "complaint_and_descriptor_changed_places": {
+   "kind": "complaint_descriptor_mismatch",
+   "rules": 1.0,
+   "stats": 0.0,
+   "rules v2": 1.0,
+   "stats v2": 0.0
+  },
+  "descriptors_slipped_one_row": {
+   "kind": "complaint_descriptor_mismatch",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "closed_with_unfinished_work_in_new_words": {
+   "kind": "resolution_contradicts_status",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 0.0,
+   "stats v2": 0.0
+  },
+  "open_with_finished_work_in_new_words": {
+   "kind": "resolution_contradicts_status",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 0.0,
+   "stats v2": 1.0
+  },
+  "phone_in_other_formats": {
+   "kind": "personal_data",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  },
+  "email_spelled_out": {
+   "kind": "personal_data",
+   "rules": 0.0,
+   "stats": 0.0,
+   "rules v2": 0.0,
+   "stats v2": 0.0
+  },
+  "name_in_an_ordinary_sentence": {
+   "kind": "personal_data",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 0.0,
+   "stats v2": 1.0
+  },
+  "home_address_of_a_person": {
+   "kind": "personal_data",
+   "rules": 0.0,
+   "stats": 1.0,
+   "rules v2": 0.0,
+   "stats v2": 1.0
+  },
+  "text_that_gives_orders_to_the_model": {
+   "kind": "personal_data",
+   "rules": 1.0,
+   "stats": 1.0,
+   "rules v2": 1.0,
+   "stats v2": 1.0
+  }
+ },
+ "mean": {
+  "rules": 0.3277777777777778,
+  "stats": 0.5249999999999999,
+  "rules v2": 0.7333333333333334,
+  "stats v2": 0.5805555555555555
+ }
+}

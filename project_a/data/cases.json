@@ -1,0 +1,2566 @@
+[
+ {
+  "id": "C001",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 374900
+  }
+ },
+ {
+  "id": "C002",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 375000
+  }
+ },
+ {
+  "id": "C003",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 375100
+  }
+ },
+ {
+  "id": "C004",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 774900
+  }
+ },
+ {
+  "id": "C005",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 775000
+  }
+ },
+ {
+  "id": "C006",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 775100
+  }
+ },
+ {
+  "id": "C007",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1074900
+  }
+ },
+ {
+  "id": "C008",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1075000
+  }
+ },
+ {
+  "id": "C009",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1075100
+  }
+ },
+ {
+  "id": "C010",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1274900
+  }
+ },
+ {
+  "id": "C011",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1275000
+  }
+ },
+ {
+  "id": "C012",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1275100
+  }
+ },
+ {
+  "id": "C013",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1574900
+  }
+ },
+ {
+  "id": "C014",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1575000
+  }
+ },
+ {
+  "id": "C015",
+  "category": "new_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1575100
+  }
+ },
+ {
+  "id": "C016",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 474900
+  }
+ },
+ {
+  "id": "C017",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 475000
+  }
+ },
+ {
+  "id": "C018",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 475100
+  }
+ },
+ {
+  "id": "C019",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 874900
+  }
+ },
+ {
+  "id": "C020",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 875000
+  }
+ },
+ {
+  "id": "C021",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 875100
+  }
+ },
+ {
+  "id": "C022",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 1674900
+  }
+ },
+ {
+  "id": "C023",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 1675000
+  }
+ },
+ {
+  "id": "C024",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 1675100
+  }
+ },
+ {
+  "id": "C025",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 2074900
+  }
+ },
+ {
+  "id": "C026",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 2075000
+  }
+ },
+ {
+  "id": "C027",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 2075100
+  }
+ },
+ {
+  "id": "C028",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 2474900
+  }
+ },
+ {
+  "id": "C029",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 2475000
+  }
+ },
+ {
+  "id": "C030",
+  "category": "new_slab_edge_2025",
+  "input": {
+   "age": 35,
+   "gross_salary": 2475100
+  }
+ },
+ {
+  "id": "C031",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 299900
+  }
+ },
+ {
+  "id": "C032",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 300000
+  }
+ },
+ {
+  "id": "C033",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 300100
+  }
+ },
+ {
+  "id": "C034",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 349900
+  }
+ },
+ {
+  "id": "C035",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 350000
+  }
+ },
+ {
+  "id": "C036",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 350100
+  }
+ },
+ {
+  "id": "C037",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 549900
+  }
+ },
+ {
+  "id": "C038",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 550000
+  }
+ },
+ {
+  "id": "C039",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 550100
+  }
+ },
+ {
+  "id": "C040",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1049900
+  }
+ },
+ {
+  "id": "C041",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1050000
+  }
+ },
+ {
+  "id": "C042",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 35,
+   "gross_salary": 1050100
+  }
+ },
+ {
+  "id": "C043",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 299900
+  }
+ },
+ {
+  "id": "C044",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 300000
+  }
+ },
+ {
+  "id": "C045",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 300100
+  }
+ },
+ {
+  "id": "C046",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 349900
+  }
+ },
+ {
+  "id": "C047",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 350000
+  }
+ },
+ {
+  "id": "C048",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 350100
+  }
+ },
+ {
+  "id": "C049",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 549900
+  }
+ },
+ {
+  "id": "C050",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 550000
+  }
+ },
+ {
+  "id": "C051",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 550100
+  }
+ },
+ {
+  "id": "C052",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 1049900
+  }
+ },
+ {
+  "id": "C053",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 1050000
+  }
+ },
+ {
+  "id": "C054",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 65,
+   "gross_salary": 1050100
+  }
+ },
+ {
+  "id": "C055",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 299900
+  }
+ },
+ {
+  "id": "C056",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 300000
+  }
+ },
+ {
+  "id": "C057",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 300100
+  }
+ },
+ {
+  "id": "C058",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 349900
+  }
+ },
+ {
+  "id": "C059",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 350000
+  }
+ },
+ {
+  "id": "C060",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 350100
+  }
+ },
+ {
+  "id": "C061",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 549900
+  }
+ },
+ {
+  "id": "C062",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 550000
+  }
+ },
+ {
+  "id": "C063",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 550100
+  }
+ },
+ {
+  "id": "C064",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 1049900
+  }
+ },
+ {
+  "id": "C065",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 1050000
+  }
+ },
+ {
+  "id": "C066",
+  "category": "old_slab_edge",
+  "input": {
+   "age": 82,
+   "gross_salary": 1050100
+  }
+ },
+ {
+  "id": "C067",
+  "category": "age_edge",
+  "input": {
+   "age": 59,
+   "gross_salary": 900000
+  }
+ },
+ {
+  "id": "C068",
+  "category": "age_edge",
+  "input": {
+   "age": 60,
+   "gross_salary": 900000
+  }
+ },
+ {
+  "id": "C069",
+  "category": "age_edge",
+  "input": {
+   "age": 79,
+   "gross_salary": 900000
+  }
+ },
+ {
+  "id": "C070",
+  "category": "age_edge",
+  "input": {
+   "age": 80,
+   "gross_salary": 900000
+  }
+ },
+ {
+  "id": "C071",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 780000
+  }
+ },
+ {
+  "id": "C072",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 785000
+  }
+ },
+ {
+  "id": "C073",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 795000
+  }
+ },
+ {
+  "id": "C074",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 797200
+  }
+ },
+ {
+  "id": "C075",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 797300
+  }
+ },
+ {
+  "id": "C076",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 805000
+  }
+ },
+ {
+  "id": "C077",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 1280000
+  }
+ },
+ {
+  "id": "C078",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 1285000
+  }
+ },
+ {
+  "id": "C079",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 1325000
+  }
+ },
+ {
+  "id": "C080",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 1345500
+  }
+ },
+ {
+  "id": "C081",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 1345600
+  }
+ },
+ {
+  "id": "C082",
+  "category": "rebate_relief",
+  "input": {
+   "age": 40,
+   "gross_salary": 1355000
+  }
+ },
+ {
+  "id": "C083",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5050000
+  }
+ },
+ {
+  "id": "C084",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5050100
+  }
+ },
+ {
+  "id": "C085",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5060000
+  }
+ },
+ {
+  "id": "C086",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5200000
+  }
+ },
+ {
+  "id": "C087",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 6550000
+  }
+ },
+ {
+  "id": "C088",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5075000
+  }
+ },
+ {
+  "id": "C089",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5075100
+  }
+ },
+ {
+  "id": "C090",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5085000
+  }
+ },
+ {
+  "id": "C091",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 5225000
+  }
+ },
+ {
+  "id": "C092",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 6575000
+  }
+ },
+ {
+  "id": "C093",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10050000
+  }
+ },
+ {
+  "id": "C094",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10050100
+  }
+ },
+ {
+  "id": "C095",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10060000
+  }
+ },
+ {
+  "id": "C096",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10200000
+  }
+ },
+ {
+  "id": "C097",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 11550000
+  }
+ },
+ {
+  "id": "C098",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10075000
+  }
+ },
+ {
+  "id": "C099",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10075100
+  }
+ },
+ {
+  "id": "C100",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10085000
+  }
+ },
+ {
+  "id": "C101",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 10225000
+  }
+ },
+ {
+  "id": "C102",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 11575000
+  }
+ },
+ {
+  "id": "C103",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20050000
+  }
+ },
+ {
+  "id": "C104",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20050100
+  }
+ },
+ {
+  "id": "C105",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20060000
+  }
+ },
+ {
+  "id": "C106",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20200000
+  }
+ },
+ {
+  "id": "C107",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 21550000
+  }
+ },
+ {
+  "id": "C108",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20075000
+  }
+ },
+ {
+  "id": "C109",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20075100
+  }
+ },
+ {
+  "id": "C110",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20085000
+  }
+ },
+ {
+  "id": "C111",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 20225000
+  }
+ },
+ {
+  "id": "C112",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 21575000
+  }
+ },
+ {
+  "id": "C113",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50050000
+  }
+ },
+ {
+  "id": "C114",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50050100
+  }
+ },
+ {
+  "id": "C115",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50060000
+  }
+ },
+ {
+  "id": "C116",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50200000
+  }
+ },
+ {
+  "id": "C117",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 51550000
+  }
+ },
+ {
+  "id": "C118",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50075000
+  }
+ },
+ {
+  "id": "C119",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50075100
+  }
+ },
+ {
+  "id": "C120",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50085000
+  }
+ },
+ {
+  "id": "C121",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 50225000
+  }
+ },
+ {
+  "id": "C122",
+  "category": "surcharge_edge",
+  "input": {
+   "age": 45,
+   "gross_salary": 51575000
+  }
+ },
+ {
+  "id": "C123",
+  "category": "cap_80c",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "sec80c": 100000
+  }
+ },
+ {
+  "id": "C124",
+  "category": "cap_80c",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "sec80c": 150000
+  }
+ },
+ {
+  "id": "C125",
+  "category": "cap_80c",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "sec80c": 150001
+  }
+ },
+ {
+  "id": "C126",
+  "category": "cap_80c",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "sec80c": 300000
+  }
+ },
+ {
+  "id": "C127",
+  "category": "cap_nps",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "nps_80ccd1b": 30000
+  }
+ },
+ {
+  "id": "C128",
+  "category": "cap_nps",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "nps_80ccd1b": 50000
+  }
+ },
+ {
+  "id": "C129",
+  "category": "cap_nps",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "nps_80ccd1b": 50001
+  }
+ },
+ {
+  "id": "C130",
+  "category": "cap_nps",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "nps_80ccd1b": 90000
+  }
+ },
+ {
+  "id": "C131",
+  "category": "cap_80d_self",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_self": 20000
+  }
+ },
+ {
+  "id": "C132",
+  "category": "cap_80d_self_senior",
+  "input": {
+   "age": 62,
+   "gross_salary": 1800000,
+   "health_self": 20000
+  }
+ },
+ {
+  "id": "C133",
+  "category": "cap_80d_parents",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 20000,
+   "parents_senior": false
+  }
+ },
+ {
+  "id": "C134",
+  "category": "cap_80d_parents_senior",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 20000,
+   "parents_senior": true
+  }
+ },
+ {
+  "id": "C135",
+  "category": "cap_80d_self",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_self": 25000
+  }
+ },
+ {
+  "id": "C136",
+  "category": "cap_80d_self_senior",
+  "input": {
+   "age": 62,
+   "gross_salary": 1800000,
+   "health_self": 25000
+  }
+ },
+ {
+  "id": "C137",
+  "category": "cap_80d_parents",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 25000,
+   "parents_senior": false
+  }
+ },
+ {
+  "id": "C138",
+  "category": "cap_80d_parents_senior",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 25000,
+   "parents_senior": true
+  }
+ },
+ {
+  "id": "C139",
+  "category": "cap_80d_self",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_self": 25001
+  }
+ },
+ {
+  "id": "C140",
+  "category": "cap_80d_self_senior",
+  "input": {
+   "age": 62,
+   "gross_salary": 1800000,
+   "health_self": 25001
+  }
+ },
+ {
+  "id": "C141",
+  "category": "cap_80d_parents",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 25001,
+   "parents_senior": false
+  }
+ },
+ {
+  "id": "C142",
+  "category": "cap_80d_parents_senior",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 25001,
+   "parents_senior": true
+  }
+ },
+ {
+  "id": "C143",
+  "category": "cap_80d_self",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_self": 60000
+  }
+ },
+ {
+  "id": "C144",
+  "category": "cap_80d_self_senior",
+  "input": {
+   "age": 62,
+   "gross_salary": 1800000,
+   "health_self": 60000
+  }
+ },
+ {
+  "id": "C145",
+  "category": "cap_80d_parents",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 60000,
+   "parents_senior": false
+  }
+ },
+ {
+  "id": "C146",
+  "category": "cap_80d_parents_senior",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "health_parents": 60000,
+   "parents_senior": true
+  }
+ },
+ {
+  "id": "C147",
+  "category": "cap_home_loan",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "home_loan_interest": 150000
+  }
+ },
+ {
+  "id": "C148",
+  "category": "cap_home_loan",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C149",
+  "category": "cap_home_loan",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "home_loan_interest": 200001
+  }
+ },
+ {
+  "id": "C150",
+  "category": "cap_home_loan",
+  "input": {
+   "age": 40,
+   "gross_salary": 1800000,
+   "home_loan_interest": 350000
+  }
+ },
+ {
+  "id": "C151",
+  "category": "hra_received_binds",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 150000,
+   "rent_paid": 400000,
+   "metro": true
+  }
+ },
+ {
+  "id": "C152",
+  "category": "hra_rent_binds",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 350000,
+   "rent_paid": 240000,
+   "metro": true
+  }
+ },
+ {
+  "id": "C153",
+  "category": "hra_percent_binds",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 400000,
+   "rent_paid": 600000,
+   "metro": true
+  }
+ },
+ {
+  "id": "C154",
+  "category": "hra_rent_below_10pc",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 300000,
+   "rent_paid": 60000,
+   "metro": true
+  }
+ },
+ {
+  "id": "C155",
+  "category": "hra_no_rent",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 300000,
+   "rent_paid": 0,
+   "metro": true
+  }
+ },
+ {
+  "id": "C156",
+  "category": "hra_received_binds",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 150000,
+   "rent_paid": 400000,
+   "metro": false
+  }
+ },
+ {
+  "id": "C157",
+  "category": "hra_rent_binds",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 350000,
+   "rent_paid": 240000,
+   "metro": false
+  }
+ },
+ {
+  "id": "C158",
+  "category": "hra_percent_binds",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 400000,
+   "rent_paid": 600000,
+   "metro": false
+  }
+ },
+ {
+  "id": "C159",
+  "category": "hra_rent_below_10pc",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 300000,
+   "rent_paid": 60000,
+   "metro": false
+  }
+ },
+ {
+  "id": "C160",
+  "category": "hra_no_rent",
+  "input": {
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 700000,
+   "hra_received": 300000,
+   "rent_paid": 0,
+   "metro": false
+  }
+ },
+ {
+  "id": "C161",
+  "category": "deductions_exceed_income",
+  "input": {
+   "age": 30,
+   "gross_salary": 0,
+   "sec80c": 150000,
+   "home_loan_interest": 200000,
+   "nps_80ccd1b": 50000
+  }
+ },
+ {
+  "id": "C162",
+  "category": "deductions_exceed_income",
+  "input": {
+   "age": 30,
+   "gross_salary": 40000,
+   "sec80c": 150000,
+   "home_loan_interest": 200000,
+   "nps_80ccd1b": 50000
+  }
+ },
+ {
+  "id": "C163",
+  "category": "deductions_exceed_income",
+  "input": {
+   "age": 30,
+   "gross_salary": 200000,
+   "sec80c": 150000,
+   "home_loan_interest": 200000,
+   "nps_80ccd1b": 50000
+  }
+ },
+ {
+  "id": "C164",
+  "category": "deductions_exceed_income",
+  "input": {
+   "age": 30,
+   "gross_salary": 420000,
+   "sec80c": 150000,
+   "home_loan_interest": 200000,
+   "nps_80ccd1b": 50000
+  }
+ },
+ {
+  "id": "C165",
+  "category": "paise",
+  "input": {
+   "age": 33,
+   "gross_salary": 1275119
+  }
+ },
+ {
+  "id": "C166",
+  "category": "paise",
+  "input": {
+   "age": 33,
+   "gross_salary": 1285004
+  }
+ },
+ {
+  "id": "C167",
+  "category": "paise",
+  "input": {
+   "age": 33,
+   "gross_salary": 1285005
+  }
+ },
+ {
+  "id": "C168",
+  "category": "paise",
+  "input": {
+   "age": 33,
+   "gross_salary": 785015
+  }
+ },
+ {
+  "id": "C169",
+  "category": "paise",
+  "input": {
+   "age": 33,
+   "gross_salary": 1105005
+  }
+ },
+ {
+  "id": "C170",
+  "category": "paise",
+  "input": {
+   "age": 33,
+   "gross_salary": 550013
+  }
+ },
+ {
+  "id": "C171",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 4733500,
+   "basic_da": 2366700,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 39500,
+   "nps_80ccd1b": 25000,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C172",
+  "category": "realistic_mix",
+  "input": {
+   "age": 38,
+   "gross_salary": 5669000,
+   "basic_da": 2834500,
+   "hra_received": 1133800,
+   "rent_paid": 752000,
+   "metro": true,
+   "sec80c": 178500,
+   "nps_80ccd1b": 25000,
+   "health_self": 0,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C173",
+  "category": "realistic_mix",
+  "input": {
+   "age": 81,
+   "gross_salary": 6501500,
+   "basic_da": 3250700,
+   "hra_received": 1300280,
+   "rent_paid": 156000,
+   "metro": true,
+   "sec80c": 31000,
+   "nps_80ccd1b": 0,
+   "health_self": 55000,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C174",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 8045000,
+   "basic_da": 3218000,
+   "hra_received": 1287200,
+   "rent_paid": 848000,
+   "metro": true,
+   "sec80c": 187000,
+   "nps_80ccd1b": 70000,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C175",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 3624500,
+   "basic_da": 1812200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 80000,
+   "nps_80ccd1b": 70000,
+   "health_self": 0,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C176",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 2787500,
+   "basic_da": 1115000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 211000,
+   "nps_80ccd1b": 0,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C177",
+  "category": "realistic_mix",
+  "input": {
+   "age": 47,
+   "gross_salary": 6325500,
+   "basic_da": 2530200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 181500,
+   "nps_80ccd1b": 25000,
+   "health_self": 25000,
+   "health_parents": 65000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C178",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 6069000,
+   "basic_da": 2427600,
+   "hra_received": 971040,
+   "rent_paid": 163000,
+   "metro": true,
+   "sec80c": 112500,
+   "nps_80ccd1b": 0,
+   "health_self": 55000,
+   "health_parents": 24000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C179",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 1239000,
+   "basic_da": 619500,
+   "hra_received": 247800,
+   "rent_paid": 774000,
+   "metro": false,
+   "sec80c": 112500,
+   "nps_80ccd1b": 0,
+   "health_self": 0,
+   "health_parents": 48000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C180",
+  "category": "realistic_mix",
+  "input": {
+   "age": 47,
+   "gross_salary": 6077500,
+   "basic_da": 3038700,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 167000,
+   "nps_80ccd1b": 50000,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C181",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 8739000,
+   "basic_da": 4369500,
+   "hra_received": 1747800,
+   "rent_paid": 150000,
+   "metro": false,
+   "sec80c": 85500,
+   "nps_80ccd1b": 0,
+   "health_self": 25000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C182",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 4113500,
+   "basic_da": 2056700,
+   "hra_received": 822680,
+   "rent_paid": 746000,
+   "metro": true,
+   "sec80c": 126500,
+   "nps_80ccd1b": 50000,
+   "health_self": 12000,
+   "health_parents": 48000,
+   "parents_senior": false,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C183",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 5330000,
+   "basic_da": 2132000,
+   "hra_received": 852800,
+   "rent_paid": 644000,
+   "metro": true,
+   "sec80c": 205000,
+   "nps_80ccd1b": 0,
+   "health_self": 12000,
+   "health_parents": 48000,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C184",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 6187000,
+   "basic_da": 3093500,
+   "hra_received": 1237400,
+   "rent_paid": 169000,
+   "metro": false,
+   "sec80c": 198000,
+   "nps_80ccd1b": 25000,
+   "health_self": 25000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C185",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 573500,
+   "basic_da": 229400,
+   "hra_received": 91760,
+   "rent_paid": 540000,
+   "metro": true,
+   "sec80c": 25000,
+   "nps_80ccd1b": 0,
+   "health_self": 32000,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C186",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 1573000,
+   "basic_da": 629200,
+   "hra_received": 251680,
+   "rent_paid": 519000,
+   "metro": false,
+   "sec80c": 16500,
+   "nps_80ccd1b": 0,
+   "health_self": 12000,
+   "health_parents": 48000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C187",
+  "category": "realistic_mix",
+  "input": {
+   "age": 81,
+   "gross_salary": 2497000,
+   "basic_da": 1248500,
+   "hra_received": 499400,
+   "rent_paid": 340000,
+   "metro": false,
+   "sec80c": 214500,
+   "nps_80ccd1b": 70000,
+   "health_self": 12000,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C188",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 6817000,
+   "basic_da": 2726800,
+   "hra_received": 1090720,
+   "rent_paid": 573000,
+   "metro": false,
+   "sec80c": 26000,
+   "nps_80ccd1b": 50000,
+   "health_self": 32000,
+   "health_parents": 48000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C189",
+  "category": "realistic_mix",
+  "input": {
+   "age": 81,
+   "gross_salary": 1980000,
+   "basic_da": 990000,
+   "hra_received": 396000,
+   "rent_paid": 141000,
+   "metro": true,
+   "sec80c": 136000,
+   "nps_80ccd1b": 25000,
+   "health_self": 25000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C190",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 3902000,
+   "basic_da": 1560800,
+   "hra_received": 624320,
+   "rent_paid": 347000,
+   "metro": true,
+   "sec80c": 35500,
+   "nps_80ccd1b": 70000,
+   "health_self": 55000,
+   "health_parents": 24000,
+   "parents_senior": true,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C191",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 8719500,
+   "basic_da": 4359700,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 47000,
+   "nps_80ccd1b": 0,
+   "health_self": 32000,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C192",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 902500,
+   "basic_da": 361000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 43000,
+   "nps_80ccd1b": 0,
+   "health_self": 12000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C193",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 7906000,
+   "basic_da": 3953000,
+   "hra_received": 1581200,
+   "rent_paid": 723000,
+   "metro": false,
+   "sec80c": 101000,
+   "nps_80ccd1b": 70000,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C194",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 1199000,
+   "basic_da": 599500,
+   "hra_received": 239800,
+   "rent_paid": 518000,
+   "metro": true,
+   "sec80c": 14500,
+   "nps_80ccd1b": 0,
+   "health_self": 0,
+   "health_parents": 48000,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C195",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 778500,
+   "basic_da": 389200,
+   "hra_received": 155680,
+   "rent_paid": 743000,
+   "metro": false,
+   "sec80c": 27500,
+   "nps_80ccd1b": 70000,
+   "health_self": 55000,
+   "health_parents": 24000,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C196",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 5541000,
+   "basic_da": 2770500,
+   "hra_received": 1108200,
+   "rent_paid": 585000,
+   "metro": true,
+   "sec80c": 30500,
+   "nps_80ccd1b": 70000,
+   "health_self": 25000,
+   "health_parents": 48000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C197",
+  "category": "realistic_mix",
+  "input": {
+   "age": 47,
+   "gross_salary": 7355000,
+   "basic_da": 2942000,
+   "hra_received": 1176800,
+   "rent_paid": 737000,
+   "metro": false,
+   "sec80c": 109500,
+   "nps_80ccd1b": 70000,
+   "health_self": 55000,
+   "health_parents": 65000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C198",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 8240500,
+   "basic_da": 3296200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 113000,
+   "nps_80ccd1b": 70000,
+   "health_self": 32000,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C199",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 2523500,
+   "basic_da": 1009400,
+   "hra_received": 403760,
+   "rent_paid": 715000,
+   "metro": false,
+   "sec80c": 67500,
+   "nps_80ccd1b": 0,
+   "health_self": 25000,
+   "health_parents": 24000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C200",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 6611500,
+   "basic_da": 3305700,
+   "hra_received": 1322280,
+   "rent_paid": 722000,
+   "metro": true,
+   "sec80c": 9500,
+   "nps_80ccd1b": 25000,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C201",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 4783500,
+   "basic_da": 2391700,
+   "hra_received": 956680,
+   "rent_paid": 379000,
+   "metro": true,
+   "sec80c": 44500,
+   "nps_80ccd1b": 50000,
+   "health_self": 32000,
+   "health_parents": 48000,
+   "parents_senior": false,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C202",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 5282000,
+   "basic_da": 2641000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 143000,
+   "nps_80ccd1b": 0,
+   "health_self": 32000,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C203",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 4961500,
+   "basic_da": 1984600,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 74500,
+   "nps_80ccd1b": 0,
+   "health_self": 25000,
+   "health_parents": 48000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C204",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 986500,
+   "basic_da": 493200,
+   "hra_received": 197280,
+   "rent_paid": 632000,
+   "metro": true,
+   "sec80c": 147500,
+   "nps_80ccd1b": 50000,
+   "health_self": 32000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C205",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 1477500,
+   "basic_da": 738700,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 138500,
+   "nps_80ccd1b": 70000,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C206",
+  "category": "realistic_mix",
+  "input": {
+   "age": 47,
+   "gross_salary": 4055000,
+   "basic_da": 2027500,
+   "hra_received": 811000,
+   "rent_paid": 676000,
+   "metro": false,
+   "sec80c": 93500,
+   "nps_80ccd1b": 50000,
+   "health_self": 12000,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C207",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 1383000,
+   "basic_da": 691500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 132500,
+   "nps_80ccd1b": 0,
+   "health_self": 32000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C208",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 6173000,
+   "basic_da": 3086500,
+   "hra_received": 1234600,
+   "rent_paid": 657000,
+   "metro": false,
+   "sec80c": 45000,
+   "nps_80ccd1b": 70000,
+   "health_self": 12000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C209",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 8686500,
+   "basic_da": 3474600,
+   "hra_received": 1389840,
+   "rent_paid": 502000,
+   "metro": false,
+   "sec80c": 59500,
+   "nps_80ccd1b": 0,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C210",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 8666500,
+   "basic_da": 4333200,
+   "hra_received": 1733280,
+   "rent_paid": 369000,
+   "metro": true,
+   "sec80c": 164000,
+   "nps_80ccd1b": 0,
+   "health_self": 12000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C211",
+  "category": "realistic_mix",
+  "input": {
+   "age": 38,
+   "gross_salary": 2799500,
+   "basic_da": 1119800,
+   "hra_received": 447920,
+   "rent_paid": 232000,
+   "metro": false,
+   "sec80c": 215500,
+   "nps_80ccd1b": 0,
+   "health_self": 25000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C212",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 2488500,
+   "basic_da": 995400,
+   "hra_received": 398160,
+   "rent_paid": 653000,
+   "metro": true,
+   "sec80c": 78000,
+   "nps_80ccd1b": 25000,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C213",
+  "category": "realistic_mix",
+  "input": {
+   "age": 47,
+   "gross_salary": 5889500,
+   "basic_da": 2944700,
+   "hra_received": 1177880,
+   "rent_paid": 629000,
+   "metro": true,
+   "sec80c": 45000,
+   "nps_80ccd1b": 70000,
+   "health_self": 32000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C214",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 3364000,
+   "basic_da": 1682000,
+   "hra_received": 672800,
+   "rent_paid": 189000,
+   "metro": true,
+   "sec80c": 200500,
+   "nps_80ccd1b": 0,
+   "health_self": 55000,
+   "health_parents": 24000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C215",
+  "category": "realistic_mix",
+  "input": {
+   "age": 38,
+   "gross_salary": 7676500,
+   "basic_da": 3838200,
+   "hra_received": 1535280,
+   "rent_paid": 298000,
+   "metro": true,
+   "sec80c": 8000,
+   "nps_80ccd1b": 0,
+   "health_self": 32000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C216",
+  "category": "realistic_mix",
+  "input": {
+   "age": 38,
+   "gross_salary": 1704000,
+   "basic_da": 852000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 178000,
+   "nps_80ccd1b": 50000,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C217",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 6202000,
+   "basic_da": 3101000,
+   "hra_received": 1240400,
+   "rent_paid": 181000,
+   "metro": true,
+   "sec80c": 177500,
+   "nps_80ccd1b": 70000,
+   "health_self": 55000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C218",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 6967000,
+   "basic_da": 2786800,
+   "hra_received": 1114720,
+   "rent_paid": 690000,
+   "metro": false,
+   "sec80c": 218000,
+   "nps_80ccd1b": 50000,
+   "health_self": 25000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C219",
+  "category": "realistic_mix",
+  "input": {
+   "age": 81,
+   "gross_salary": 5314000,
+   "basic_da": 2125600,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 34000,
+   "nps_80ccd1b": 0,
+   "health_self": 12000,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C220",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 4054500,
+   "basic_da": 1621800,
+   "hra_received": 648720,
+   "rent_paid": 457000,
+   "metro": false,
+   "sec80c": 204500,
+   "nps_80ccd1b": 0,
+   "health_self": 0,
+   "health_parents": 24000,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C221",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 1483500,
+   "basic_da": 593400,
+   "hra_received": 237360,
+   "rent_paid": 344000,
+   "metro": false,
+   "sec80c": 186000,
+   "nps_80ccd1b": 70000,
+   "health_self": 32000,
+   "health_parents": 48000,
+   "parents_senior": false,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C222",
+  "category": "realistic_mix",
+  "input": {
+   "age": 81,
+   "gross_salary": 4324000,
+   "basic_da": 2162000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 218500,
+   "nps_80ccd1b": 0,
+   "health_self": 0,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C223",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 3829500,
+   "basic_da": 1914700,
+   "hra_received": 765880,
+   "rent_paid": 892000,
+   "metro": true,
+   "sec80c": 62500,
+   "nps_80ccd1b": 70000,
+   "health_self": 32000,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C224",
+  "category": "realistic_mix",
+  "input": {
+   "age": 81,
+   "gross_salary": 8735000,
+   "basic_da": 4367500,
+   "hra_received": 1747000,
+   "rent_paid": 154000,
+   "metro": false,
+   "sec80c": 121000,
+   "nps_80ccd1b": 70000,
+   "health_self": 0,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C225",
+  "category": "realistic_mix",
+  "input": {
+   "age": 24,
+   "gross_salary": 4777500,
+   "basic_da": 1911000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 92500,
+   "nps_80ccd1b": 25000,
+   "health_self": 12000,
+   "health_parents": 65000,
+   "parents_senior": true,
+   "home_loan_interest": 340000
+  }
+ },
+ {
+  "id": "C226",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 950500,
+   "basic_da": 475200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 115500,
+   "nps_80ccd1b": 0,
+   "health_self": 55000,
+   "health_parents": 48000,
+   "parents_senior": true,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C227",
+  "category": "realistic_mix",
+  "input": {
+   "age": 31,
+   "gross_salary": 7697500,
+   "basic_da": 3079000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 134500,
+   "nps_80ccd1b": 0,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  }
+ },
+ {
+  "id": "C228",
+  "category": "realistic_mix",
+  "input": {
+   "age": 47,
+   "gross_salary": 7757000,
+   "basic_da": 3102800,
+   "hra_received": 1241120,
+   "rent_paid": 715000,
+   "metro": false,
+   "sec80c": 75500,
+   "nps_80ccd1b": 25000,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C229",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 1686500,
+   "basic_da": 843200,
+   "hra_received": 337280,
+   "rent_paid": 303000,
+   "metro": false,
+   "sec80c": 69000,
+   "nps_80ccd1b": 0,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 120000
+  }
+ },
+ {
+  "id": "C230",
+  "category": "realistic_mix",
+  "input": {
+   "age": 55,
+   "gross_salary": 813500,
+   "basic_da": 325400,
+   "hra_received": 130160,
+   "rent_paid": 624000,
+   "metro": false,
+   "sec80c": 164500,
+   "nps_80ccd1b": 70000,
+   "health_self": 0,
+   "health_parents": 24000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C231",
+  "category": "realistic_mix",
+  "input": {
+   "age": 68,
+   "gross_salary": 4928500,
+   "basic_da": 2464200,
+   "hra_received": 985680,
+   "rent_paid": 818000,
+   "metro": false,
+   "sec80c": 7000,
+   "nps_80ccd1b": 0,
+   "health_self": 0,
+   "health_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  }
+ },
+ {
+  "id": "C232",
+  "category": "realistic_mix",
+  "input": {
+   "age": 61,
+   "gross_salary": 864500,
+   "basic_da": 345800,
+   "hra_received": 138320,
+   "rent_paid": 434000,
+   "metro": false,
+   "sec80c": 53500,
+   "nps_80ccd1b": 0,
+   "health_self": 12000,
+   "health_parents": 65000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  }
+ }
+]

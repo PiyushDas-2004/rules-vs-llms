@@ -1,0 +1,104 @@
+{
+ "names": {
+  "abbreviated": {
+   "right": 6,
+   "of": 15,
+   "wrong": {
+    "addr_ln_1": "",
+    "cat": "",
+    "dept_cd": "",
+    "opn_ts": "complaint_type",
+    "req_id": "",
+    "res_txt": "",
+    "st_cd": "",
+    "sub_cat": "",
+    "zip5": ""
+   }
+  },
+  "spanish": {
+   "right": 5,
+   "of": 15,
+   "wrong": {
+    "codigo_postal": "",
+    "dependencia": "",
+    "detalle": "",
+    "direccion": "",
+    "distrito": "descriptor",
+    "fecha_apertura": "",
+    "fecha_cierre": "",
+    "numero_caso": "",
+    "resultado": "",
+    "tipo_queja": ""
+   }
+  },
+  "coded": {
+   "right": 2,
+   "of": 15,
+   "wrong": {
+    "F01": "",
+    "F02": "",
+    "F03": "",
+    "F04": "",
+    "F05": "",
+    "F06": "",
+    "F07": "",
+    "F08": "",
+    "F09": "",
+    "F10": "",
+    "F11": "",
+    "F12": "",
+    "F13": ""
+   }
+  }
+ },
+ "content": {
+  "abbreviated": {
+   "right": 6,
+   "of": 15,
+   "wrong": {
+    "cls_ts": "longitude",
+    "dept_cd": "",
+    "etl_run": "unique_key",
+    "lat": "",
+    "lng": "",
+    "opn_ts": "",
+    "req_id": "",
+    "st_cd": "",
+    "zip5": ""
+   }
+  },
+  "spanish": {
+   "right": 6,
+   "of": 15,
+   "wrong": {
+    "codigo_postal": "",
+    "dependencia": "",
+    "estado": "",
+    "etl_run": "unique_key",
+    "fecha_apertura": "longitude",
+    "fecha_cierre": "",
+    "latitud": "",
+    "longitud": "",
+    "numero_caso": ""
+   }
+  },
+  "coded": {
+   "right": 6,
+   "of": 15,
+   "wrong": {
+    "F01": "",
+    "F03": "longitude",
+    "F05": "",
+    "F07": "",
+    "F10": "",
+    "F11": "",
+    "F12": "",
+    "F13": "",
+    "etl_run": "unique_key"
+   }
+  }
+ },
+ "llm": {
+  "not_run": "b_onboarding: response not saved and GEMINI_API_KEY is empty in .env"
+ }
+}

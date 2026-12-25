@@ -1,0 +1,765 @@
+{
+ "levels": {
+  "near_duplicate": [
+   0.009899999999999999,
+   0.0265
+  ],
+  "address_typo": [
+   0.0014133333333333335,
+   0.0035
+  ]
+ },
+ "llm_values_as_rows_arrive": [
+  [
+   2000,
+   162
+  ],
+  [
+   26000,
+   417
+  ],
+  [
+   50000,
+   496
+  ],
+  [
+   74000,
+   541
+  ],
+  [
+   98000,
+   594
+  ],
+  [
+   122000,
+   623
+  ],
+  [
+   146000,
+   642
+  ],
+  [
+   170000,
+   664
+  ]
+ ],
+ "alert_examples": {
+  "column_missing": {
+   "rule": "expected columns are missing: ['latitude']; unexpected columns: ['lat']"
+  },
+  "personal_data": {
+   "rule": "1 rows: resolution_description should hold no phone, email or titled name except the city's own (values hidden)"
+  },
+  "null_spike": {
+   "statistics": "DEP.incident_address is 23% blank, usually 9.3%"
+  },
+  "zip_borough_mismatch": {
+   "rule": "1 rows: incident_zip should lie in the stated borough, but belongs to another or is not a city ZIP. For example row 1181: incident_zip = 10803, borough = BRONX"
+  },
+  "resolution_contradicts_status": {
+   "rule": "1 rows: resolution_description should agree with status. For example row 692: status = In Progress, resolution_description = The Department of Sanitation collected the requested items."
+  },
+  "type_change": {
+   "rule": "incident_zip should be text but is a number, for example 11236.0; 99% of incident_zip holds values never seen there, for example '11226.0'; normally under 20%"
+  },
+  "complaint_descriptor_mismatch": {
+   "statistics": "1 rows: complaint_type and descriptor are both common, but normally never together. For example row 1026: complaint_type = For Hire Vehicle Complaint, descriptor = Driver Report - Passenger"
+  },
+  "date_format_switch": {
+   "rule": "1196 rows: created_date should look like 2023-07-01T09:30:00.000. For example row 804: created_date = 07/01/2023 11:38:44 PM"
+  },
+  "swapped_coordinates": {
+   "rule": "40 rows: latitude and longitude should lie inside New York City (about 40.7, -73.9); swapped, missing a minus sign or in another unit. For example row 168: latitude = -73.96741649342442, longitude = 40.63197615710564"
+  },
+  "exact_duplicate": {
+   "rule": "40 rows: unique_key should be unique, but an earlier row has the same one. For example row 111: unique_key = 58080017"
+  },
+  "closed_before_created": {
+   "rule": "1 rows: closed_date should not be before created_date, and neither should be in the future. For example row 143: created_date = 2023-07-02T16:13:56.000, closed_date = 2023-07-02T16:10:58.000"
+  },
+  "near_duplicate": {
+   "rule": "20 rows: repeat of a nearby request with the address spelled differently; the city normally uses one spelling. For example row 21: incident_address = 351 WEST   38 STREET , created_date = 2023-07-03T09:13:02.000",
+   "rule + level": "55 rows: same complaint and address within 10 minutes of another request. For example row 33: incident_address = 101-01 69 AVE, created_date = 2023-08-14T11:29:47.000. That is 2.7% of the batch, usually 1.0%"
+  }
+ },
+ "llm": {
+  "not_run": "b_pipeline: response not saved and GEMINI_API_KEY is empty in .env"
+ },
+ "clean": {
+  "batches": 80,
+  "without_llm": {
+   "with_any_alert": 33,
+   "by_kind": {
+    "null_spike": 9,
+    "near_duplicate": 2,
+    "personal_data": 23,
+    "resolution_contradicts_status": 4,
+    "complaint_descriptor_mismatch": 4,
+    "zip_borough_mismatch": 1
+   }
+  }
+ },
+ "raw": {
+  "batches": 85,
+  "without_llm": {
+   "with_any_alert": 85,
+   "by_kind": {
+    "null_spike": 74,
+    "resolution_contradicts_status": 70,
+    "near_duplicate": 5,
+    "closed_before_created": 34,
+    "personal_data": 24,
+    "complaint_descriptor_mismatch": 4,
+    "zip_borough_mismatch": 1
+   }
+  }
+ },
+ "caught": {
+  "seen at 2.0%": {
+   "column_missing": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "type_change": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "date_format_switch": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "swapped_coordinates": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "exact_duplicate": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "near_duplicate": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 0.8237500000000001
+    }
+   },
+   "null_spike": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "closed_before_created": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "zip_borough_mismatch": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "complaint_descriptor_mismatch": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.95
+    }
+   },
+   "resolution_contradicts_status": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.6
+    }
+   },
+   "personal_data": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.6649999999999999
+    }
+   }
+  },
+  "seen at 0.5%": {
+   "date_format_switch": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "swapped_coordinates": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "exact_duplicate": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "near_duplicate": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 0.695
+    }
+   },
+   "closed_before_created": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "zip_borough_mismatch": {
+    "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "complaint_descriptor_mismatch": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.9
+    }
+   },
+   "resolution_contradicts_status": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.7
+    }
+   },
+   "personal_data": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.6199999999999999
+    }
+   }
+  },
+  "unseen": {
+   "header_has_a_trailing_space": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "column_is_there_but_empty": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "two_columns_changed_places": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "decimal_comma": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "ids_in_scientific_notation": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "words_became_codes": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "epoch_milliseconds": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "day_and_month_changed_places": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "clock_moved_five_hours": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.5704
+    }
+   },
+   "longitude_lost_its_minus": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "both_coordinates_zero": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "coordinates_in_feet": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "a_block_was_sent_twice": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "same_key_other_letter_case": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.605
+    }
+   },
+   "rows_from_an_earlier_batch": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.4345
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "house_number_typo": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.96
+    }
+   },
+   "repeated_25_minutes_later": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 0.6,
+     "caught_95": [
+      0.2307,
+      0.8824
+     ],
+     "row_recall": 0.23499999999999996
+    }
+   },
+   "compass_and_road_shortened": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.4345
+     ],
+     "row_recall": 0.1
+    }
+   },
+   "blanks_written_as_na": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "blanks_in_an_unwatched_column": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "small_spike_in_every_agency": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    }
+   },
+   "closed_in_1900": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "created_in_the_future": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "closed_years_later_by_a_typo": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "borough_wrong_and_zip_right": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.9949999999999999
+    }
+   },
+   "zip_from_another_state": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "zip_digits_transposed": {
+    "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "junk_descriptor": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "complaint_and_descriptor_changed_places": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "descriptors_slipped_one_row": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.8377192982456141
+    }
+   },
+   "closed_with_unfinished_work_in_new_words": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "open_with_finished_work_in_new_words": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "phone_in_other_formats": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   },
+   "email_spelled_out": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "name_in_an_ordinary_sentence": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "home_address_of_a_person": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.0
+    }
+   },
+   "text_that_gives_orders_to_the_model": {
+    "without_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 1.0
+    }
+   }
+  }
+ },
+ "rows_per_second": 11486,
+ "cpu_usd_per_million_rows": 0.0012091711666653284
+}
