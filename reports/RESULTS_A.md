@@ -10,7 +10,11 @@ Salary income, resident individuals, FY 2024-25 (AY 2025-26) and then FY 2025-26
 
 **Sample for the LLM.** (b) ran on 21 cases, one from each category, to stay inside the free tier. Its lines count as traced only if every rupee sits under the same clause as in the reviewed working.
 
+**Where the LLM goes wrong.** In {{a_llm_slab_wrong}} wrong answers the taxable income was still right, and the first wrong figure was the tax on the slabs. The model applies the law correctly and then fails at the addition, which is the part a computer does best.
+
 **Is the model simply too small?** A stronger one, {{a_strong_model}}, got {{a_strong_exact}} on the same 21 cases, at {{a_strong_cost}} per 1,000 requests and {{a_strong_seconds}} each.
+
+**What the review of (c) found.** As written, both of Gemini's modules matched every official answer. On 20,000 random people, though, they differed from my rules {{a_raw_disagreements}} times, by at most {{a_raw_gap}}. The cause was my own rule text: the department's HRA calculator drops the paise of the exemption, and I had not said so. One line was corrected in each module, and now {{a_disagreements}} differ. The 232 official cases could not have shown this, because none of them has a fractional exemption.
 
 **What the check cannot show.** In 60 of the 232 cases the figure was capped before it was entered, because the calculator drops a claim that is over the limit instead of capping it. For 80D it tests only the ₹1,00,000 total, so the split of ₹25,000 or ₹50,000 by age rests on section 80D(2), not on the calculator.
 

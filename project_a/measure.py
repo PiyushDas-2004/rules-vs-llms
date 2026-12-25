@@ -52,22 +52,29 @@ def as_input(case: dict, fy: str) -> TaxInput:
     return TaxInput(**{**case["input"], "fy": fy})
 
 
-def by_clause(lines) -> dict[str, float]:
-    """Rupees under each clause. Subtotals are not steps, so they are left out."""
-    out: dict[str, float] = {}
+def by_clause(lines) -> dict[str, list[float]]:
+    """The amounts under each clause. Subtotals are not steps, so they are left out."""
+    out: dict[str, list[float]] = {}
     for line in lines:
         label, amount, clause = (line["label"], line["amount"], line["clause"]) if isinstance(line, dict) else line
         if re.search(r"total|taxable|gross", str(label), re.I):
             continue
         key = next((k for k, pattern in CLAUSES.items() if re.search(pattern, f"{clause} {label}", re.I)), "none")
-        out[key] = out.get(key, 0) + abs(float(amount))
+        out.setdefault(key, []).append(float(amount))
     return out
 
 
 def traced(lines, reviewed_lines) -> bool:
-    """Every rupee of the reviewed working appears under the same clause in this one."""
+    """Every rupee of the reviewed working appears under the same clause in this one. A charge and the
+    relief from it may be one line or two, and signs may differ."""
     mine = by_clause(lines)
-    return all(abs(mine.get(k, 0) - v) <= 1 for k, v in by_clause(reviewed_lines).items())
+
+    def found(clause: str, want: float) -> bool:
+        amounts = mine.get(clause, [0.0])
+        sizes = sorted(map(abs, amounts))
+        return any(abs(got - want) <= 1 for got in (abs(sum(amounts)), sum(sizes), sizes[-1] - sum(sizes[:-1])))
+
+    return all(found(k, abs(sum(v))) for k, v in by_clause(reviewed_lines).items())
 
 
 def hand(inp: TaxInput) -> dict:
@@ -105,14 +112,16 @@ def run_llm(fy: str, model: str | None = None) -> dict:
         if ans is None:
             unreadable += 1
             continue
-        got = {g: getattr(ans, g) for g in REGIMES}
+        got, reviewed = {g: getattr(ans, g) for g in REGIMES}, hand(inp)
         ok = [got[g].total_tax == truth[c["id"]][g] for g in REGIMES]
         gaps += [abs(got[g].total_tax - truth[c["id"]][g]) for g in REGIMES]
-        wrong += [{"case": c["id"], "category": c["category"], "regime": g, "got": got[g].total_tax, "official": truth[c["id"]][g]}
+        first_wrong = lambda g: next((p for p in PARTS if abs(getattr(got[g], p) - reviewed[g][p]) > 1), "total_tax")
+        wrong += [{"case": c["id"], "category": c["category"], "regime": g, "got": got[g].total_tax, "official": truth[c["id"]][g],
+                   "first_wrong_step": first_wrong(g)}
                   for g, good in zip(REGIMES, ok) if not good]
         right += all(ok)
         one_regime += sum(ok)
-        trace += all(traced([line.model_dump() for line in got[g].lines], hand(inp)[g]["lines"]) for g in REGIMES)
+        trace += all(traced([line.model_dump() for line in got[g].lines], reviewed[g]["lines"]) for g in REGIMES)
     seconds = sorted(r.seconds for r in replies)
     return {"cases": len(sample), "exact": right, "exact_95": wilson(right, len(sample)), "exact_by_regime": one_regime,
             "unreadable": unreadable, "largest_error": max(gaps), "median_error_when_wrong": st.median([g for g in gaps if g] or [0]),
@@ -146,16 +155,17 @@ def random_input(rng: random.Random, fy: str) -> TaxInput:
                     home_loan_interest=claim(400_000))
 
 
-def disagreements(fy: str, n: int = 20_000) -> dict:
+def disagreements(fy: str, raw: bool = False, n: int = 20_000) -> dict:
     """Release check: the hand-written and the LLM-compiled rules must agree on random people too."""
-    rng, count, first = random.Random(2024), 0, None
+    rng, count, largest, first = random.Random(2024), 0, 0, None
     for _ in range(n):
         inp = random_input(rng, fy)
-        a, c = hand(inp), compute_compiled(inp)
-        if any(a[g][p] != c[g][p] for g in REGIMES for p in PARTS):
-            count += 1
+        a, c = hand(inp), compute_compiled(inp, raw)
+        gap = max(abs(a[g][p] - c[g][p]) for g in REGIMES for p in PARTS)
+        if gap:
+            count, largest = count + 1, max(largest, gap)
             first = first or inp.model_dump()
-    return {"random_inputs": n, "disagreements": count, "first": first}
+    return {"random_inputs": n, "disagreements": count, "largest_gap": largest, "first": first}
 
 
 def parser(fn, name: str) -> dict:
@@ -201,7 +211,8 @@ def main() -> bool:
     for fy in ("2024-25", "2025-26"):
         out[fy] = {"a_hand_rules": run_local(hand, fy), "b_llm_query_time": attempt(run_llm, fy),
                    "c_compiled_raw": attempt(run_local, lambda inp: compute_compiled(inp, raw=True), fy),
-                   "c_compiled_reviewed": attempt(run_local, compute_compiled, fy), "a_versus_c": attempt(disagreements, fy)}
+                   "c_compiled_reviewed": attempt(run_local, compute_compiled, fy), "a_versus_c_raw": attempt(disagreements, fy, True),
+                   "a_versus_c": attempt(disagreements, fy)}
         for k, v in out[fy].items():
             print(fy, k, {a: b for a, b in v.items() if a != "wrong"}, flush=True)
     out["stronger_model"] = attempt(run_llm, "2024-25", STRONGER)

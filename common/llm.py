@@ -79,7 +79,7 @@ def have_key() -> bool:
 @lru_cache
 def _client():
     from google import genai
-    return genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip(), http_options={"timeout": 240_000})
+    return genai.Client(api_key=os.environ["GEMINI_API_KEY"].strip())
 
 
 def ask(task: str, prompt: str, schema=None, repeat: int = 0, model: str | None = None) -> Reply:
@@ -98,7 +98,10 @@ def ask(task: str, prompt: str, schema=None, repeat: int = 0, model: str | None 
     from google.genai import errors, types
     from httpx2 import TransportError
 
-    config = types.GenerateContentConfig()
+    # The small models sometimes never stop writing. A cut-off answer is unreadable, and counted as such.
+    small = model != STRONGER
+    config = types.GenerateContentConfig(max_output_tokens=8_192 if small else None,
+                                         http_options=types.HttpOptions(timeout=60_000 if small else 240_000))
     if schema:
         config.response_mime_type = "application/json"
         config.response_schema = schema

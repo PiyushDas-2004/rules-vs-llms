@@ -99,6 +99,24 @@
   }
  },
  "llm": {
-  "not_run": "b_onboarding: response not saved and GEMINI_API_KEY is empty in .env"
- }
+  "abbreviated": {
+   "right": 15,
+   "of": 15,
+   "wrong": {}
+  },
+  "spanish": {
+   "right": 15,
+   "of": 15,
+   "wrong": {}
+  },
+  "coded": {
+   "right": 13,
+   "of": 15,
+   "wrong": {
+    "F04": "complaint_type",
+    "F09": "descriptor"
+   }
+  }
+ },
+ "llm_usd_per_customer": 0.0006404166666666666
 }
