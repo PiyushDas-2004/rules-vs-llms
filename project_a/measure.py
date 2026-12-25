@@ -107,7 +107,12 @@ def run_llm(fy: str, model: str | None = None) -> dict:
     replies, gaps, wrong = [], [], []
     for c in sample:
         inp = as_input(c, fy)
-        ans, reply = compute_llm(inp, model=model)
+        try:
+            ans, reply = compute_llm(inp, model=model)
+        except LiveCallNeeded:
+            if model != STRONGER:
+                raise
+            continue  # its free daily limit is about 20 calls, so it covers only part of the sample
         replies.append(reply)
         if ans is None:
             unreadable += 1
@@ -122,11 +127,13 @@ def run_llm(fy: str, model: str | None = None) -> dict:
         right += all(ok)
         one_regime += sum(ok)
         trace += all(traced([line.model_dump() for line in got[g].lines], reviewed[g]["lines"]) for g in REGIMES)
+    if not replies:
+        raise LiveCallNeeded("no saved answer from the stronger model")
     seconds = sorted(r.seconds for r in replies)
-    return {"cases": len(sample), "exact": right, "exact_95": wilson(right, len(sample)), "exact_by_regime": one_regime,
+    return {"cases": len(replies), "exact": right, "exact_95": wilson(right, len(replies)), "exact_by_regime": one_regime,
             "unreadable": unreadable, "largest_error": max(gaps), "median_error_when_wrong": st.median([g for g in gaps if g] or [0]),
             "median_ms": round(st.median(seconds) * 1000), "slowest_ms": round(seconds[-1] * 1000),
-            "usd_per_1000": sum(r.usd for r in replies) / len(sample) * 1000,
+            "usd_per_1000": sum(r.usd for r in replies) / len(replies) * 1000,
             "tokens_in": round(st.mean(r.input_tokens for r in replies)), "tokens_out": round(st.mean(r.output_tokens for r in replies)),
             "traceable": trace, "model": replies[0].model, "wrong": wrong}
 

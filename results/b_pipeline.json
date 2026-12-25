@@ -48,7 +48,8 @@
    "rule": "expected columns are missing: ['latitude']; unexpected columns: ['lat']"
   },
   "personal_data": {
-   "rule": "1 rows: resolution_description should hold no phone, email or titled name except the city's own (values hidden)"
+   "rule": "1 rows: resolution_description should hold no phone, email or titled name except the city's own (values hidden)",
+   "rule, then LLM on new values": "39 rows: Contains a person's name."
   },
   "null_spike": {
    "statistics": "DEP.incident_address is 23% blank, usually 9.3%"
@@ -57,12 +58,14 @@
    "rule": "1 rows: incident_zip should lie in the stated borough, but belongs to another or is not a city ZIP. For example row 1181: incident_zip = 10803, borough = BRONX"
   },
   "resolution_contradicts_status": {
-   "rule": "1 rows: resolution_description should agree with status. For example row 692: status = In Progress, resolution_description = The Department of Sanitation collected the requested items."
+   "rule": "1 rows: resolution_description should agree with status. For example row 692: status = In Progress, resolution_description = The Department of Sanitation collected the requested items.",
+   "rule, then LLM on new values": "1 rows: Request status is in progress but text says it is finished.. For example row 692: status = In Progress, resolution_description = The Department of Sanitation collected the requested items."
   },
   "type_change": {
    "rule": "incident_zip should be text but is a number, for example 11236.0; 99% of incident_zip holds values never seen there, for example '11226.0'; normally under 20%"
   },
   "complaint_descriptor_mismatch": {
+   "rule, then LLM on new values": "1 rows: Flower planters are landscape items, not standing water.. For example row 1755: complaint_type = Standing Water, descriptor = Flower Planters",
    "statistics": "1 rows: complaint_type and descriptor are both common, but normally never together. For example row 1026: complaint_type = For Hire Vehicle Complaint, descriptor = Driver Report - Passenger"
   },
   "date_format_switch": {
@@ -83,7 +86,20 @@
   }
  },
  "llm": {
-  "not_run": "b_pipeline: response not saved and GEMINI_API_KEY is empty in .env"
+  "model": "gemini-3.1-flash-lite",
+  "calls": 25,
+  "values": 1476,
+  "left_unjudged": 0,
+  "usd": 0.042639750000000004,
+  "usd_per_1000_values": 0.028888719512195123,
+  "usual_texts": 546,
+  "usual_texts_called_contradictions": 26,
+  "seconds_per_call": 2.395,
+  "values_in_a_year_of_city_data": {
+   "distinct_texts_by_status": 919,
+   "distinct_descriptors_by_type": 1224
+  },
+  "usd_for_a_year_of_city_data": 0.06190852591463415
  },
  "clean": {
   "batches": 80,
@@ -96,6 +112,17 @@
     "resolution_contradicts_status": 4,
     "complaint_descriptor_mismatch": 4,
     "zip_borough_mismatch": 1
+   }
+  },
+  "with_llm": {
+   "with_any_alert": 23,
+   "by_kind": {
+    "null_spike": 9,
+    "near_duplicate": 2,
+    "complaint_descriptor_mismatch": 8,
+    "resolution_contradicts_status": 4,
+    "zip_borough_mismatch": 1,
+    "personal_data": 1
    }
   }
  },
@@ -112,12 +139,33 @@
     "complaint_descriptor_mismatch": 4,
     "zip_borough_mismatch": 1
    }
+  },
+  "with_llm": {
+   "with_any_alert": 80,
+   "by_kind": {
+    "null_spike": 74,
+    "near_duplicate": 5,
+    "closed_before_created": 34,
+    "complaint_descriptor_mismatch": 9,
+    "resolution_contradicts_status": 4,
+    "zip_borough_mismatch": 1,
+    "personal_data": 1
+   }
   }
  },
  "caught": {
   "seen at 2.0%": {
    "column_missing": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": null
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -136,10 +184,28 @@
       1.0
      ],
      "row_recall": null
+    },
+    "with_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": null
     }
    },
    "date_format_switch": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -158,10 +224,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "exact_duplicate": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -180,10 +264,28 @@
       1.0
      ],
      "row_recall": 0.8237500000000001
+    },
+    "with_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 0.8237500000000001
     }
    },
    "null_spike": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": null
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -202,10 +304,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "zip_borough_mismatch": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -224,6 +344,15 @@
       1.0
      ],
      "row_recall": 0.95
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.7649999999999999
     }
    },
    "resolution_contradicts_status": {
@@ -235,6 +364,15 @@
       1.0
      ],
      "row_recall": 0.6
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.5800000000000001
     }
    },
    "personal_data": {
@@ -246,12 +384,30 @@
       1.0
      ],
      "row_recall": 0.6649999999999999
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.99
     }
    }
   },
   "seen at 0.5%": {
    "date_format_switch": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -270,10 +426,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "exact_duplicate": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -292,10 +466,28 @@
       1.0
      ],
      "row_recall": 0.695
+    },
+    "with_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 0.695
     }
    },
    "closed_before_created": {
     "without_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 20,
      "caught": 1.0,
      "caught_95": [
@@ -314,6 +506,15 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 20,
+     "caught": 1.0,
+     "caught_95": [
+      0.8389,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "complaint_descriptor_mismatch": {
@@ -325,6 +526,15 @@
       1.0
      ],
      "row_recall": 0.9
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.7400000000000001
     }
    },
    "resolution_contradicts_status": {
@@ -336,6 +546,15 @@
       1.0
      ],
      "row_recall": 0.7
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 0.8,
+     "caught_95": [
+      0.3755,
+      0.9638
+     ],
+     "row_recall": 0.45999999999999996
     }
    },
    "personal_data": {
@@ -347,12 +566,30 @@
       1.0
      ],
      "row_recall": 0.6199999999999999
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.96
     }
    }
   },
   "unseen": {
    "header_has_a_trailing_space": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -371,10 +608,28 @@
       1.0
      ],
      "row_recall": null
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
     }
    },
    "two_columns_changed_places": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -393,10 +648,28 @@
       1.0
      ],
      "row_recall": null
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
     }
    },
    "ids_in_scientific_notation": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -415,10 +688,28 @@
       1.0
      ],
      "row_recall": null
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
     }
    },
    "epoch_milliseconds": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -437,10 +728,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "clock_moved_five_hours": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.5704
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -459,10 +768,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "both_coordinates_zero": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -481,10 +808,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "a_block_was_sent_twice": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -503,10 +848,28 @@
       1.0
      ],
      "row_recall": 0.605
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.605
     }
    },
    "rows_from_an_earlier_batch": {
     "without_llm": {
+     "batches": 5,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.4345
+     ],
+     "row_recall": 0.0
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 0.0,
      "caught_95": [
@@ -525,10 +888,28 @@
       1.0
      ],
      "row_recall": 0.96
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.96
     }
    },
    "repeated_25_minutes_later": {
     "without_llm": {
+     "batches": 5,
+     "caught": 0.6,
+     "caught_95": [
+      0.2307,
+      0.8824
+     ],
+     "row_recall": 0.23499999999999996
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 0.6,
      "caught_95": [
@@ -547,10 +928,28 @@
       0.4345
      ],
      "row_recall": 0.1
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.4345
+     ],
+     "row_recall": 0.1
     }
    },
    "blanks_written_as_na": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -569,10 +968,28 @@
       1.0
      ],
      "row_recall": null
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
     }
    },
    "small_spike_in_every_agency": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": null
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -591,10 +1008,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "created_in_the_future": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -613,10 +1048,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "borough_wrong_and_zip_right": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 0.9949999999999999
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -635,10 +1088,28 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
     }
    },
    "zip_digits_transposed": {
     "without_llm": {
+     "batches": 5,
+     "caught": 1.0,
+     "caught_95": [
+      0.5655,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 5,
      "caught": 1.0,
      "caught_95": [
@@ -657,6 +1128,15 @@
       0.6576
      ],
      "row_recall": 0.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.4
     }
    },
    "complaint_and_descriptor_changed_places": {
@@ -668,6 +1148,15 @@
       0.6576
      ],
      "row_recall": 0.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 0.0,
+     "caught_95": [
+      0.0,
+      0.6576
+     ],
+     "row_recall": 0.025
     }
    },
    "descriptors_slipped_one_row": {
@@ -679,6 +1168,15 @@
       1.0
      ],
      "row_recall": 0.8377192982456141
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.449874686716792
     }
    },
    "closed_with_unfinished_work_in_new_words": {
@@ -690,6 +1188,15 @@
       0.6576
      ],
      "row_recall": 0.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.8125
     }
    },
    "open_with_finished_work_in_new_words": {
@@ -701,10 +1208,28 @@
       0.6576
      ],
      "row_recall": 0.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.7625
     }
    },
    "phone_in_other_formats": {
     "without_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 1.0
+    },
+    "with_llm": {
      "batches": 2,
      "caught": 1.0,
      "caught_95": [
@@ -723,6 +1248,15 @@
       0.6576
      ],
      "row_recall": 0.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.9875
     }
    },
    "name_in_an_ordinary_sentence": {
@@ -734,6 +1268,15 @@
       0.6576
      ],
      "row_recall": 0.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.9624999999999999
     }
    },
    "home_address_of_a_person": {
@@ -745,6 +1288,15 @@
       0.6576
      ],
      "row_recall": 0.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.975
     }
    },
    "text_that_gives_orders_to_the_model": {
@@ -756,10 +1308,19 @@
       1.0
      ],
      "row_recall": 1.0
+    },
+    "with_llm": {
+     "batches": 2,
+     "caught": 1.0,
+     "caught_95": [
+      0.3424,
+      1.0
+     ],
+     "row_recall": 0.9875
     }
    }
   }
  },
- "rows_per_second": 11486,
- "cpu_usd_per_million_rows": 0.0012091711666653284
+ "rows_per_second": 12688,
+ "cpu_usd_per_million_rows": 0.0010946373194464186
 }

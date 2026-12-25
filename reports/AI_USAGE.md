@@ -5,11 +5,11 @@
 | Tool | Used for |
 |---|---|
 | Claude Code (Claude Opus) | Planning, code, tests, reading the Gazette copies of the Acts, running the experiments, and drafting these documents. |
-| Gemini ({{b_model}}, free tier) | The model under test in both projects. Every answer is saved in `results/llm_cache`. |
+| Gemini, free tier | The models under test: {{a_small_model}} (Project A), {{a_strong_model}} (compiling the rules, and as the stronger comparison) and {{b_model}} (Project B). Every answer is saved in `results/llm_cache`. |
 
 Claude wrote the code, the tests and the first draft of these documents.
 
-**My part:** _(to be written by the candidate before submitting)_
+**My part:** I gave Claude the assignment, asked for a full re-check of the finished work before any LLM call was made, and questioned whether the Gemini calls were needed at all when a local model was available. My own line-by-line review of the compiled rules is still open (`project_a/llm/compiled/REVIEW.md`).
 
 ## Where the AI was wrong, and how it was caught
 
@@ -22,10 +22,9 @@ Claude wrote the code, the tests and the first draft of these documents.
 
 ## Other mistakes worth knowing about
 
-- **A flattering benchmark.** Claude wrote both the injected faults and the detectors, and the scores were close to 100%. On 37 fault styles written after the detectors were frozen, the rules scored 34%. Both numbers are reported.
+- **A flattering benchmark.** Claude wrote both the injected faults and the detectors, and the scores were close to 100%. On 37 fault styles written after the detectors were frozen, the rules scored {{b_unseen_rules_v1}}. Both numbers are reported.
 - **"Clean" data that was not clean.** Blank-rate alerts on clean batches looked like false alarms. Checking them against all 3.2 million rows showed that they were real outages.
 - **An unfair test.** One unseen style swaps day and month, which is impossible after the 12th. Those undamaged batches were counted as misses until the odd 60% score gave it away.
-
 - **A setting that no longer exists.** The code set the temperature to 0 so that Gemini would repeat its answers. Google has deprecated that setting and ignores it without a warning. Reading the current documentation before the runs showed it, and it was removed.
 
 ## Rules I kept

@@ -1,12 +1,12 @@
 # Decision matrix
 
-One row per component or check. "LLM" appears only where a measurement shows it beats the alternatives.
+One row per component or check. "LLM" appears only where a measurement shows that it catches something rules and statistics miss.
 
 ## Project A
 
 | Component | Decision | Measurement behind it | What would change it |
 |---|---|---|---|
-| Tax arithmetic | **Rule** | 232 of 232 official answers in both years, {{a_ms}}, all traced. LLM: {{a_llm_exact}} (FY 2024-25) and {{a_llm_exact_new}} (FY 2025-26). | Nothing foreseeable: rules are exact, free and auditable. |
+| Tax arithmetic | **Rule** | 232 of 232 official answers in both years, {{a_ms}}, all traced. Small LLM: {{a_llm_exact}} and {{a_llm_exact_new}}. Strong LLM: {{a_strong_exact}}, but {{a_strong_seconds}} each and {{a_strong_cost}} per 1,000. | Nothing foreseeable: rules are exact, free and auditable. |
 | Which regime, and why | **Rule** | Derived from the same lines as the tax, so it cannot contradict it. | – |
 | Reading the message | **Hybrid** | LLM labels, code checks: {{a_parser_complete}} complete and {{a_parser_silent}} silently wrong. Rules only: {{a_regex_complete}} and {{a_regex_silent}}. | If most users choose the form. |
 | When to ask a question | **Rule** | {{a_parser_ask}} right with LLM labels. Each reason to ask is one tested line. | – |
@@ -29,7 +29,7 @@ Figures are *damaged batches caught / clean batches that alert*. RESULTS_B.md ha
 | Blank spike | **Statistics** | {{m_null_spike}} | Every agency has its own normal. A fixed limit is wrong for most of them. |
 | Closed before created | **Rule** | {{m_closed_before_created}} | A comparison of two dates. An isolation forest found 1% of the bad rows. |
 | ZIP vs borough | **Rule** | {{m_zip_borough_mismatch}} | A lookup learned from the data itself. Coordinates miss wrong ZIPs that are close by. |
-| Complaint vs descriptor | **Rule, then LLM** | {{m_complaint_descriptor_mismatch}} | The rule finds pairs it has never seen; most are fine. The LLM judges each new pair once. |
-| Resolution vs status | **LLM** | {{m_resolution_contradicts_status}} | Meaning, not keywords. Rules caught none of the new wordings. |
+| Complaint vs descriptor | **Statistics + LLM** | {{m_complaint_descriptor_mismatch}} | Only the LLM catches junk descriptors. Statistics finds more of the rows I damaged. As built, the LLM replaces it; the next version should run both. |
+| Resolution vs status | **LLM + history** | {{m_resolution_contradicts_status}} | Rules caught none of the new wordings and the LLM did. Alone it alerts on every clean batch, so wording that was always normal for this customer is left out. |
 | Personal data | **Rule, then LLM** | {{m_personal_data}} | Rules find and mask contact details. The LLM reads the rest for names and addresses. |
-| Mapping a new customer's columns | **LLM, then person** | – | 6 of 15 columns | {{m_onboarding}} | Column names carry meaning. Done once per customer, so the cost is irrelevant. |
+| Mapping a new customer's columns | **LLM, then person** | 13 of 45 columns | 18 of 45 columns | {{m_onboarding}} | Column names carry meaning. Done once per customer, so the cost is irrelevant. |

@@ -71,7 +71,9 @@ def main() -> bool:
         usd, left = sum(r.usd for r in pipe.llm.replies), sum(map(len, pipe.queue.values()))
         city = {k: sum(int(r["n"]) for r in load("b_profile_full")[k]["rows"]) for k in ("distinct_texts_by_status", "distinct_descriptors_by_type")}
         out["llm"] = {"model": pipe.llm.replies[0].model, "calls": len(pipe.llm.replies), "values": queued, "left_unjudged": left, "usd": usd,
-                      "usd_per_1000_values": usd / queued * 1000, "seconds_per_call": float(np.median([r.seconds for r in pipe.llm.replies])),
+                      "usd_per_1000_values": usd / queued * 1000,
+                      "usual_texts": len(pipe.usual_texts), "usual_texts_called_contradictions":
+                          sum(bool(pipe.verdicts.get(v, {}).get("resolution_contradicts_status")) for v in pipe.usual_texts), "seconds_per_call": float(np.median([r.seconds for r in pipe.llm.replies])),
                       "values_in_a_year_of_city_data": city, "usd_for_a_year_of_city_data": usd / queued * sum(city.values())}
     except LiveCallNeeded as err:
         out["llm"] = {"not_run": str(err)}

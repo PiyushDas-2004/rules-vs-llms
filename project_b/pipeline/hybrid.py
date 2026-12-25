@@ -76,6 +76,9 @@ class Hybrid:
         for check in ("near_duplicate", "address_typo"):
             shares = [len(getattr(self.rules, check)(batch(ref, i, BATCH)).rows) / BATCH for i in range(len(ref) // BATCH)]
             self.levels[check] = (float(np.mean(shares)), float(np.quantile(shares, 0.98)))
+        # The city often closes a request whose text says "will be repaired within 30 days". By meaning that
+        # is a contradiction, but it is what they always do. The LLM cannot know that; the history can.
+        self.usual_texts = set(self._values(ref)[1].unique())
 
     def run(self, b: pd.DataFrame) -> list[Alert]:
         self.enqueue(b)
@@ -103,10 +106,11 @@ class Hybrid:
         safe, texts, pairs = self._values(b)
 
         def look_up(kind: str, items: pd.Series, show: tuple[str, ...]):
-            found = {v: self.verdicts.get(v, {}) for v in items.unique()}
+            found = {v: self.verdicts.get(v, {}) for v in items.unique()
+                     if not (kind == "resolution_contradicts_status" and v in self.usual_texts)}
             contact = {v: "a contact detail that is not the city's" for v in found
                        if kind == "personal_data" and HIDDEN in v and "public" not in found[v]}
-            why = items.map({v: f.get(kind) or contact.get(v, "") for v, f in found.items()})
+            why = items.map({v: f.get(kind) or contact.get(v, "") for v, f in found.items()}).fillna("")
             reasons = why[why != ""]
             return kind, "rule, then LLM on new values", from_mask(why != "", reasons.iloc[0] if len(reasons) else "", safe, show)
 

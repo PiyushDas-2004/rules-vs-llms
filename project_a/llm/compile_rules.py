@@ -2,8 +2,8 @@
 
   python -m project_a.llm.compile_rules 2024-25
 
-compiled/raw/ keeps exactly what the model wrote. compiled/ is the version a person has reviewed, and
-the only one that is shipped. Before either is saved the code must parse, may import only `decimal`,
+compiled/raw/ keeps exactly what the model wrote. compiled/ is the corrected version, and the only
+one that may ship, once a person has signed REVIEW.md. Before either is saved the code must parse, may import only `decimal`,
 and may not touch files, the network or Python internals.
 """
 from __future__ import annotations
@@ -65,7 +65,7 @@ def module_name(fy: str) -> str:
 
 
 def generate(fy: str) -> Path:
-    """Ask once, check, and save. A reviewed file is never overwritten. It is one call a year, so the
+    """Ask once, check, and save. A corrected file is never overwritten. It is one call a year, so the
     stronger model is worth its price here."""
     reply = ask("a_compile", PROMPT.format(law=law_text(fy), fields=", ".join(FIELDS)), model=STRONGER)
     match = re.search(r"```(?:python)?\s*\n(.*?)```", reply.text, re.S)
@@ -77,7 +77,7 @@ def generate(fy: str) -> Path:
     (OUT / "raw" / name).write_text(f'"""Exactly as written by {reply.model} from llm/law/{module_name(fy)}.md. Not reviewed."""\n'
                                     + code, encoding="utf-8")
     if not (OUT / name).exists():
-        (OUT / name).write_text(f'"""Written by {reply.model} from llm/law/{module_name(fy)}.md, then reviewed: see REVIEW.md."""\n'
+        (OUT / name).write_text(f'"""Written by {reply.model} from llm/law/{module_name(fy)}.md, then corrected: see REVIEW.md."""\n'
                                 + code, encoding="utf-8")
     return OUT / name
 

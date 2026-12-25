@@ -147,15 +147,23 @@ def test_a_contact_alert_falls_only_if_the_text_names_the_organisation(ref, pipe
     assert rows_of(pipe.judged(b), "personal_data") == [9]
 
 
+def test_wording_that_was_always_normal_here_raises_nothing(ref, pipe):
+    answers(pipe, contradictions=[{"item": 1, "why": "says unfinished"}])
+    pipe.enqueue(ref)
+    pipe.review()
+    assert rows_of(pipe.judged(ref), "resolution_contradicts_status") == []
+
+
 def test_each_text_is_judged_once_and_blanks_never(ref, pipe):
     b = ref.copy()
-    b.loc[:9, "resolution_description"] = ""
+    b.loc[:4, "resolution_description"] = ""
+    b.loc[55:, "resolution_description"] = "An inspector is still to come."
     sent = answers(pipe, contradictions=[{"item": 1, "why": "says unfinished"}])
     for _ in range(3):
         pipe.enqueue(b)
         pipe.review()
-    assert len(sent) == 1 and "\n2. " not in sent[0]
-    assert rows_of(pipe.judged(b), "resolution_contradicts_status") == list(range(10, 60))
+    assert len(sent) == 1 and "\n2. " in sent[0] and "\n3. " not in sent[0]
+    assert rows_of(pipe.judged(b), "resolution_contradicts_status") == list(range(55, 60))
 
 
 def test_a_batch_with_a_damaged_column_never_reaches_the_llm(ref, pipe):

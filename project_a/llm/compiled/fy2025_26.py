@@ -1,4 +1,4 @@
-"""Written by gemini-helium from llm/law/fy2025_26.md, then reviewed: see REVIEW.md."""
+"""Written by gemini-helium from llm/law/fy2025_26.md, then corrected: see REVIEW.md."""
 from decimal import Decimal
 
 __all__ = ["compute"]
@@ -125,7 +125,7 @@ def _compute_hra_exemption(t: dict) -> Decimal:
     excess_rent = max(_ZERO, rent_paid - _HRA_RENT_SALARY_RATE * basic_da)
     city_rate = _HRA_METRO_RATE if t["metro"] else _HRA_NON_METRO_RATE
     city_cap = city_rate * basic_da
-    # Review: paise dropped, as the department's HRA calculator does. The rule text had not said so.
+    # Corrected: paise dropped, as the department's HRA calculator does. The rule text had not said so.
     return Decimal(_drop_paise(min(hra_received, excess_rent, city_cap)))
 
 

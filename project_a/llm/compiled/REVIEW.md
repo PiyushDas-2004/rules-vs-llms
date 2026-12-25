@@ -1,7 +1,7 @@
 # Review of the LLM-compiled rules
 
 `raw/` holds the two modules exactly as `gemini-helium` wrote them, one call each. The files next to
-this one are the corrected versions, and the only ones the advisor may use.
+this one are the corrected versions. The advisor itself runs on the hand-written rules.
 
 ## What the automatic comparison showed
 
@@ -17,4 +17,6 @@ on the 20,000 random people. `python -m project_a.measure` repeats the compariso
 
 ## Reviewed by a person
 
-_(to be completed by the candidate: name, date, and what was compared with the rule text)_
+**Still open.** The comparison above was automatic, and Claude made the one-line correction. Nobody has yet
+read both modules line by line against `llm/law/*.md`. Until a name and date stand here, the compiled
+modules serve only as a check on the hand-written rules.

@@ -1,0 +1,456 @@
+{
+ "seen": {
+  "column_missing": {
+   "bad_batches": 4,
+   "batch_detection": 0.75,
+   "batch_detection_95": [
+    0.3006,
+    0.9544
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 6,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.6097,
+    1.0
+   ],
+   "false_alarm_rows": null,
+   "clarity": 3.0,
+   "example_alert": "lat: The column 'latitude' from the usual schema has been renamed to 'lat' in this batch, which will break downstream processes expecting the original name.",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 10,
+   "seconds_per_call": 1.0815000000000001,
+   "rows_per_call": 2000,
+   "usd_per_million_rows": 0.4045875,
+   "rows_per_second": 1849
+  },
+  "type_change": {
+   "bad_batches": 4,
+   "batch_detection": 0.75,
+   "batch_detection_95": [
+    0.3006,
+    0.9544
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 6,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.6097,
+    1.0
+   ],
+   "false_alarm_rows": null,
+   "clarity": 1.0,
+   "example_alert": "incident_zip: The data type for incident_zip has changed from text to number, which causes zip codes like 11226 to be represented with decimal points (e.g., 11226.0).",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 10,
+   "seconds_per_call": 1.0015,
+   "rows_per_call": 2000,
+   "usd_per_million_rows": 0.4060375,
+   "rows_per_second": 1997
+  },
+  "date_format_switch": {
+   "bad_batches": 4,
+   "batch_detection": 0.75,
+   "batch_detection_95": [
+    0.3006,
+    0.9544
+   ],
+   "row_recall": 0.7604166666666667,
+   "row_precision": 1.0,
+   "clean_batches": 8,
+   "false_alarm_batches": 0.75,
+   "false_alarm_batches_95": [
+    0.4093,
+    0.9285
+   ],
+   "false_alarm_rows": 0.01875,
+   "clarity": 2.6666666666666665,
+   "example_alert": "row 15: created_date format is YYYYMMDDHHMMSS, expected ISO 8601; row 16: created_date format is YYYYMMDDHHMMSS, expected ISO 8601; row 17: created_date format is YYYYMMDDHHMMSS, expected ISO 8601",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 12,
+   "seconds_per_call": 0.9884999999999999,
+   "rows_per_call": 40,
+   "usd_per_million_rows": 46.626041666666666,
+   "rows_per_second": 40
+  },
+  "swapped_coordinates": {
+   "bad_batches": 4,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.5101,
+    1.0
+   ],
+   "row_recall": 0.875,
+   "row_precision": 1.0,
+   "clean_batches": 8,
+   "false_alarm_batches": 0.75,
+   "false_alarm_batches_95": [
+    0.4093,
+    0.9285
+   ],
+   "false_alarm_rows": 0.01875,
+   "clarity": 1.0,
+   "example_alert": "row 17: latitude and longitude are swapped; row 30: latitude and longitude are swapped; row 31: latitude and longitude are swapped",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 12,
+   "seconds_per_call": 0.9864999999999999,
+   "rows_per_call": 40,
+   "usd_per_million_rows": 35.65,
+   "rows_per_second": 41
+  },
+  "exact_duplicate": {
+   "bad_batches": 4,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.5101,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 8,
+   "false_alarm_batches": 0.75,
+   "false_alarm_batches_95": [
+    0.4093,
+    0.9285
+   ],
+   "false_alarm_rows": 0.01875,
+   "clarity": 2.0,
+   "example_alert": "row 24: unique_key 58055187 is a duplicate of row 3; row 27: unique_key 58060837 is a duplicate of row 1; row 31: unique_key 58058217 is a duplicate of row 13",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 12,
+   "seconds_per_call": 0.9864999999999999,
+   "rows_per_call": 40,
+   "usd_per_million_rows": 37.579166666666666,
+   "rows_per_second": 41
+  },
+  "near_duplicate": {
+   "bad_batches": 4,
+   "batch_detection": 0.75,
+   "batch_detection_95": [
+    0.3006,
+    0.9544
+   ],
+   "row_recall": 0.625,
+   "row_precision": 0.6166666666666667,
+   "clean_batches": 8,
+   "false_alarm_batches": 0.75,
+   "false_alarm_batches_95": [
+    0.4093,
+    0.9285
+   ],
+   "false_alarm_rows": 0.01875,
+   "clarity": 0.3333333333333333,
+   "example_alert": "row 10: Row 10 is a near-copy of row 4 (same complaint, place, and within minutes); row 28: Row 28 is a near-copy of row 7 (same complaint, place, and within minutes); row 29: ZIP code 11385 is not in the borough of QUEENS",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 12,
+   "seconds_per_call": 1.0375,
+   "rows_per_call": 40,
+   "usd_per_million_rows": 37.857812499999994,
+   "rows_per_second": 39
+  },
+  "null_spike": {
+   "bad_batches": 4,
+   "batch_detection": 0.75,
+   "batch_detection_95": [
+    0.3006,
+    0.9544
+   ],
+   "row_recall": null,
+   "row_precision": null,
+   "clean_batches": 6,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.6097,
+    1.0
+   ],
+   "false_alarm_rows": null,
+   "clarity": 2.6666666666666665,
+   "example_alert": "NYPD.incident_zip: There is a sudden rise in blanks for the incident_zip column within the NYPD agency. The current batch reports 33% blanks for this agency, which is a significant increase from the historical 1% rate.",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 10,
+   "seconds_per_call": 1.0234999999999999,
+   "rows_per_call": 2000,
+   "usd_per_million_rows": 0.40875,
+   "rows_per_second": 1954
+  },
+  "closed_before_created": {
+   "bad_batches": 4,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.5101,
+    1.0
+   ],
+   "row_recall": 0.9375,
+   "row_precision": 1.0,
+   "clean_batches": 8,
+   "false_alarm_batches": 0.75,
+   "false_alarm_batches_95": [
+    0.4093,
+    0.9285
+   ],
+   "false_alarm_rows": 0.01875,
+   "clarity": 1.5,
+   "example_alert": "row 16: closed_date occurs before created_date; row 25: closed_date occurs before created_date; row 30: closed_date occurs before created_date",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 12,
+   "seconds_per_call": 1.0375,
+   "rows_per_call": 40,
+   "usd_per_million_rows": 37.137499999999996,
+   "rows_per_second": 39
+  },
+  "zip_borough_mismatch": {
+   "bad_batches": 4,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.5101,
+    1.0
+   ],
+   "row_recall": 0.4375,
+   "row_precision": 1.0,
+   "clean_batches": 8,
+   "false_alarm_batches": 0.75,
+   "false_alarm_batches_95": [
+    0.4093,
+    0.9285
+   ],
+   "false_alarm_rows": 0.01875,
+   "clarity": 2.25,
+   "example_alert": "row 25: incident_zip 10301 is located in STATEN ISLAND, not QUEENS; row 27: incident_zip 10037 is located in MANHATTAN, not BROOKLYN",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 12,
+   "seconds_per_call": 0.9864999999999999,
+   "rows_per_call": 40,
+   "usd_per_million_rows": 35.315625,
+   "rows_per_second": 41
+  },
+  "complaint_descriptor_mismatch": {
+   "bad_batches": 3,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.4385,
+    1.0
+   ],
+   "row_recall": 0.7416666666666666,
+   "row_precision": 0.6104377104377104,
+   "clean_batches": 3,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.4385,
+    1.0
+   ],
+   "false_alarm_rows": 0.010833333333333334,
+   "clarity": 2.0,
+   "example_alert": "45 rows: Street lights out is a street lighting issue, not residential noise.. For example row 65: complaint_type = Noise - Residential, descriptor = Multiple Street Lights Out",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 14,
+   "seconds_per_call": 1.1415,
+   "rows_per_call": 158075,
+   "usd_per_million_rows": 0.0034155425354142257,
+   "rows_per_second": 138480
+  },
+  "resolution_contradicts_status": {
+   "bad_batches": 3,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.4385,
+    1.0
+   ],
+   "row_recall": 0.5333333333333333,
+   "row_precision": 0.489795918367347,
+   "clean_batches": 3,
+   "false_alarm_batches": 1.0,
+   "false_alarm_batches_95": [
+    0.4385,
+    1.0
+   ],
+   "false_alarm_rows": 0.011666666666666667,
+   "clarity": 2.0,
+   "example_alert": "49 rows: Request is closed although future follow-up inspections are necessary.. For example row 136: status = Closed, resolution_description = The Department of Health and Mental Hygiene found violations on the pr",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 7,
+   "seconds_per_call": 1.106,
+   "rows_per_call": 210537,
+   "usd_per_million_rows": 0.003341118276633669,
+   "rows_per_second": 190359
+  },
+  "personal_data": {
+   "bad_batches": 3,
+   "batch_detection": 1.0,
+   "batch_detection_95": [
+    0.4385,
+    1.0
+   ],
+   "row_recall": 1.0,
+   "row_precision": 1.0,
+   "clean_batches": 3,
+   "false_alarm_batches": 0.0,
+   "false_alarm_batches_95": [
+    0.0,
+    0.5615
+   ],
+   "false_alarm_rows": 0.0,
+   "clarity": 0.0,
+   "example_alert": "40 rows: Contains the full name of a private citizen.",
+   "model": "gemini-3.1-flash-lite",
+   "calls": 10,
+   "seconds_per_call": 1.5135,
+   "rows_per_call": 210537,
+   "usd_per_million_rows": 0.004142504901454585,
+   "rows_per_second": 139106
+  }
+ },
+ "unseen": {
+  "header_has_a_trailing_space": {
+   "kind": "column_missing",
+   "llm": 1.0
+  },
+  "column_is_there_but_empty": {
+   "kind": "column_missing",
+   "llm": 1.0
+  },
+  "two_columns_changed_places": {
+   "kind": "column_missing",
+   "llm": 1.0
+  },
+  "decimal_comma": {
+   "kind": "type_change",
+   "llm": 1.0
+  },
+  "ids_in_scientific_notation": {
+   "kind": "type_change",
+   "llm": 1.0
+  },
+  "words_became_codes": {
+   "kind": "type_change",
+   "llm": 1.0
+  },
+  "epoch_milliseconds": {
+   "kind": "date_format_switch",
+   "llm": 1.0
+  },
+  "day_and_month_changed_places": {
+   "kind": "date_format_switch",
+   "llm": 0.0
+  },
+  "clock_moved_five_hours": {
+   "kind": "date_format_switch",
+   "llm": 1.0
+  },
+  "longitude_lost_its_minus": {
+   "kind": "swapped_coordinates",
+   "llm": 1.0
+  },
+  "both_coordinates_zero": {
+   "kind": "swapped_coordinates",
+   "llm": 0.0
+  },
+  "coordinates_in_feet": {
+   "kind": "swapped_coordinates",
+   "llm": 0.0
+  },
+  "a_block_was_sent_twice": {
+   "kind": "exact_duplicate",
+   "llm": 1.0
+  },
+  "same_key_other_letter_case": {
+   "kind": "exact_duplicate",
+   "llm": 1.0
+  },
+  "house_number_typo": {
+   "kind": "near_duplicate",
+   "llm": 0.0
+  },
+  "repeated_25_minutes_later": {
+   "kind": "near_duplicate",
+   "llm": 1.0
+  },
+  "compass_and_road_shortened": {
+   "kind": "near_duplicate",
+   "llm": 1.0
+  },
+  "blanks_written_as_na": {
+   "kind": "null_spike",
+   "llm": 0.0
+  },
+  "blanks_in_an_unwatched_column": {
+   "kind": "null_spike",
+   "llm": 1.0
+  },
+  "small_spike_in_every_agency": {
+   "kind": "null_spike",
+   "llm": 1.0
+  },
+  "closed_in_1900": {
+   "kind": "closed_before_created",
+   "llm": 1.0
+  },
+  "created_in_the_future": {
+   "kind": "closed_before_created",
+   "llm": 1.0
+  },
+  "closed_years_later_by_a_typo": {
+   "kind": "closed_before_created",
+   "llm": 0.0
+  },
+  "borough_wrong_and_zip_right": {
+   "kind": "zip_borough_mismatch",
+   "llm": 1.0
+  },
+  "zip_from_another_state": {
+   "kind": "zip_borough_mismatch",
+   "llm": 1.0
+  },
+  "zip_digits_transposed": {
+   "kind": "zip_borough_mismatch",
+   "llm": 1.0
+  },
+  "junk_descriptor": {
+   "kind": "complaint_descriptor_mismatch",
+   "llm": 1.0
+  },
+  "complaint_and_descriptor_changed_places": {
+   "kind": "complaint_descriptor_mismatch",
+   "llm": 0.0
+  },
+  "descriptors_slipped_one_row": {
+   "kind": "complaint_descriptor_mismatch",
+   "llm": 1.0
+  },
+  "closed_with_unfinished_work_in_new_words": {
+   "kind": "resolution_contradicts_status",
+   "llm": 1.0
+  },
+  "open_with_finished_work_in_new_words": {
+   "kind": "resolution_contradicts_status",
+   "llm": 1.0
+  },
+  "phone_in_other_formats": {
+   "kind": "personal_data",
+   "llm": 1.0
+  },
+  "email_spelled_out": {
+   "kind": "personal_data",
+   "llm": 1.0
+  },
+  "name_in_an_ordinary_sentence": {
+   "kind": "personal_data",
+   "llm": 1.0
+  },
+  "home_address_of_a_person": {
+   "kind": "personal_data",
+   "llm": 1.0
+  },
+  "text_that_gives_orders_to_the_model": {
+   "kind": "personal_data",
+   "llm": 1.0
+  },
+  "rows_from_an_earlier_batch": {
+   "kind": "exact_duplicate",
+   "llm": 0.0
+  }
+ },
+ "mean_unseen": 0.7777777777777777,
+ "unreadable_answers": 0
+}

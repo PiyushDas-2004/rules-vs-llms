@@ -75,27 +75,28 @@ def as_enacted_in_march(law: str) -> str:
                        "115BAC(1A), read Rs 75,000 in place of Rs 50,000.")
 
 
-def query_time() -> dict:
+def ask_all(text: str) -> dict:
     """Six cases whose new-regime tax changed. The prompt names the year, so the model could object."""
-    before, after, law = official(OLD), official(NEW), law_text(NEW)
+    before, after = official(OLD), official(NEW)
     cases = [c for c in llm_sample() if before[c["id"]]["new"] != after[c["id"]]["new"]]
-    cases = cases[:: max(1, len(cases) // 6)][:6]
+    gaps, unreadable, warned = [], 0, 0
+    for c in cases[:: max(1, len(cases) // 6)][:6]:
+        ans, _ = compute_llm(as_input(c, NEW), law=text)
+        if ans is None:
+            unreadable += 1
+            continue
+        gaps.append(ans.new.total_tax - after[c["id"]]["new"])
+        warned += bool(ans.warning.strip())
+    return tally(gaps, unreadable, warned)
+
+
+def query_time() -> dict:
+    law = law_text(NEW)
     texts = {"rule text updated": law, "rule text not updated": law_text(OLD),
              "marginal relief left out (as on the department's help page)": "\n".join(l for l in law.splitlines() if not l.startswith(RELIEF)),
              "Budget exactly as enacted in March 2025 (standard deduction not carried over)": as_enacted_in_march(law)}
     assert len(set(texts.values())) == 4, "a variant did not change the text"
-    out = {}
-    for name, text in texts.items():
-        gaps, unreadable, warned = [], 0, 0
-        for c in cases:
-            ans, _ = compute_llm(as_input(c, NEW), law=text)
-            if ans is None:
-                unreadable += 1
-                continue
-            gaps.append(ans.new.total_tax - after[c["id"]]["new"])
-            warned += bool(ans.warning.strip())
-        out[name] = tally(gaps, unreadable, warned)
-    return out
+    return {name: ask_all(text) for name, text in texts.items()}
 
 
 def compiled() -> dict:
@@ -110,7 +111,7 @@ def compiled() -> dict:
                 raised += 1
         return tally(gaps, raised)
 
-    return {"last year's module still in use": run(OLD, False), "recompiled, before review": run(NEW, True), "recompiled, after review": run(NEW, False)}
+    return {"last year's module still in use": run(OLD, False), "recompiled, as written": run(NEW, True), "recompiled, corrected": run(NEW, False)}
 
 
 def changed_lines(a: Path, b: Path) -> int:

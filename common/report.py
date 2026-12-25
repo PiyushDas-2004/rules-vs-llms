@@ -77,7 +77,7 @@ def cell(get) -> str:
 def a_comparison() -> str:
     m = load("a_measure")
     ways = {"(a) Hand-written rules": "a_hand_rules", "(b) LLM at query time": "b_llm_query_time",
-            "(c) LLM-compiled, as written": "c_compiled_raw", "(c) LLM-compiled, reviewed": "c_compiled_reviewed"}
+            "(c) LLM-compiled, as written": "c_compiled_raw", "(c) LLM-compiled, corrected": "c_compiled_reviewed"}
     of = lambda way, fy, key="exact": f"{measured(m[fy][way])[key]} of {m[fy][way]['cases']}"
     speed = lambda way: measured(m[YEARS[0]][way])["median_ms"]
 
@@ -127,7 +127,7 @@ def a_law_change() -> str:
 @fact
 def a_law_change_compiled() -> str:
     c = load("a_law_change")["c_llm_compiled"]
-    names = ("last year's module still in use", "recompiled, before review", "recompiled, after review")
+    names = ("last year's module still in use", "recompiled, as written", "recompiled, corrected")
     return table(["(c) LLM-compiled rules", "Wrong answers", "Errors raised"],
                  [[n[0].upper() + n[1:], cell(lambda: f"{measured(c)[n]['wrong']} of {c[n]['of']}"), cell(lambda: measured(c)[n]["raised_an_error"])] for n in names])
 
@@ -279,7 +279,7 @@ def scalars() -> dict:
         "a_strong_exact": lambda: f"{measured(m()['stronger_model'])['exact']} of {m()['stronger_model']['cases']}",
         "a_strong_model": lambda: measured(m()["stronger_model"])["model"],
         "a_strong_cost": lambda: usd(measured(m()["stronger_model"])["usd_per_1000"]),
-        "a_strong_seconds": lambda: f"{measured(m()['stronger_model'])['median_ms'] / 1000:.1f} s",
+        "a_strong_seconds": lambda: f"{measured(m()['stronger_model'])['median_ms'] / 1000:.0f} s",
         "a_regex_silent": lambda: str(m()["parsers"][0]["wrong_with_no_question"]),
         "a_regex_complete": lambda: f"{m()['parsers'][0]['complete_right']} of {m()['parsers'][0]['complete_of']}",
         "a_llm_cost": lambda: usd(llm(YEARS[0])["usd_per_1000"]),
@@ -296,6 +296,10 @@ def scalars() -> dict:
         "a_recheck": lambda: f"{w()['effort']['seconds_to_recheck_all_cases']} s",
         "a_llm_slab_wrong": lambda: "{} of {}".format(sum(w["first_wrong_step"] == "slab_tax" for fy in YEARS for w in llm(fy)["wrong"]),
                                                       sum(len(llm(fy)["wrong"]) for fy in YEARS)),
+        "a_repeat_answers": lambda: "{}, {} and {}".format(*(r["different_answers"] for r in measured(m()["repeats"]))),
+        "a_repeat_right": lambda: f"{sum(r['right_out_of_10'] for r in measured(m()['repeats']))} of {10 * len(m()['repeats'])}",
+        "a_old_text_warned": lambda: "{warned} of {of}".format(**measured(w()["b_llm_query_time"])["rule text not updated"]),
+        "a_old_module_wrong": lambda: "{wrong} of {of}".format(**measured(w()["c_llm_compiled"])["last year's module still in use"]),
         "a_raw_disagreements": lambda: f"{measured(m()[YEARS[1]]['a_versus_c_raw'])['disagreements']:,}",
         "a_raw_gap": lambda: rupees(max(measured(m()[fy]["a_versus_c_raw"])["largest_gap"] for fy in YEARS)),
         "a_disagreements": lambda: f"{measured(m()[YEARS[1]]['a_versus_c'])['disagreements']:,}",
@@ -318,6 +322,12 @@ def scalars() -> dict:
         "b_cost_per_million": lambda: usd(p()["cpu_usd_per_million_rows"] + measured(p()["llm"])["usd_for_a_year_of_city_data"] / 3.224723),
         "b_model": lambda: measured(p()["llm"])["model"],
         "m_onboarding": lambda: "{} of {} columns".format(*(sum(c[k] for c in measured(load("b_onboarding")["llm"]).values()) for k in ("right", "of"))),
+        "a_small_model": lambda: measured(m()[YEARS[0]]["b_llm_query_time"])["model"],
+        "b_unseen_rules_v1": lambda: pct(load("b_unseen")["mean"]["rules"]),
+        "b_unseen_stats_v1": lambda: pct(load("b_unseen")["mean"]["stats"]),
+        "b_unseen_llm": lambda: pct(load("b_llm")["mean_unseen"]),
+        "b_usual_texts": lambda: measured(p()["llm"])["usual_texts"],
+        "b_usual_called": lambda: measured(p()["llm"])["usual_texts_called_contradictions"],
     } | {f"m_{kind}": lambda kind=kind: in_short(kind) for kind in NAMES}
 
 

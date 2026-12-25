@@ -9,21 +9,378 @@
    ],
    "crashed": 0,
    "identical_over_10_runs": true,
-   "median_ms": 0.144,
-   "usd_per_1000": 3.449916196750634e-06,
+   "median_ms": 0.132,
+   "usd_per_1000": 2.797168335014614e-06,
    "traceable": 232
   },
   "b_llm_query_time": {
-   "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+   "cases": 21,
+   "exact": 2,
+   "exact_95": [
+    0.0265,
+    0.2891
+   ],
+   "exact_by_regime": 5,
+   "unreadable": 0,
+   "largest_error": 698750,
+   "median_error_when_wrong": 13000,
+   "median_ms": 2468,
+   "slowest_ms": 3562,
+   "usd_per_1000": 1.5494476190476192,
+   "tokens_in": 1550,
+   "tokens_out": 434,
+   "traceable": 0,
+   "model": "gemini-3.5-flash-lite",
+   "wrong": [
+    {
+     "case": "C008",
+     "category": "new_slab_edge",
+     "regime": "old",
+     "got": 122200,
+     "official": 124800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C008",
+     "category": "new_slab_edge",
+     "regime": "new",
+     "got": 62400,
+     "official": 52000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C023",
+     "category": "new_slab_edge_2025",
+     "regime": "old",
+     "got": 335400,
+     "official": 312000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C023",
+     "category": "new_slab_edge_2025",
+     "regime": "new",
+     "got": 171600,
+     "official": 176800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C069",
+     "category": "age_edge",
+     "regime": "new",
+     "got": 44200,
+     "official": 33800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C077",
+     "category": "rebate_relief",
+     "regime": "old",
+     "got": 201760,
+     "official": 188760,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C077",
+     "category": "rebate_relief",
+     "regime": "new",
+     "got": 121160,
+     "official": 84240,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C103",
+     "category": "surcharge_edge",
+     "regime": "old",
+     "got": 7650500,
+     "official": 6951750,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C103",
+     "category": "surcharge_edge",
+     "regime": "new",
+     "got": 7471750,
+     "official": 6796270,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C125",
+     "category": "cap_80c",
+     "regime": "old",
+     "got": 280800,
+     "official": 304200,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C125",
+     "category": "cap_80c",
+     "regime": "new",
+     "got": 252200,
+     "official": 215800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C129",
+     "category": "cap_nps",
+     "regime": "old",
+     "got": 327600,
+     "official": 335400,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C129",
+     "category": "cap_nps",
+     "regime": "new",
+     "got": 257400,
+     "official": 215800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C139",
+     "category": "cap_80d_self",
+     "regime": "old",
+     "got": 356200,
+     "official": 343200,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C139",
+     "category": "cap_80d_self",
+     "regime": "new",
+     "got": 236600,
+     "official": 215800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C140",
+     "category": "cap_80d_self_senior",
+     "regime": "old",
+     "got": 343200,
+     "official": 340598,
+     "first_wrong_step": "taxable_income"
+    },
+    {
+     "case": "C140",
+     "category": "cap_80d_self_senior",
+     "regime": "new",
+     "got": 226200,
+     "official": 215800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C141",
+     "category": "cap_80d_parents",
+     "regime": "old",
+     "got": 356199,
+     "official": 343200,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C141",
+     "category": "cap_80d_parents",
+     "regime": "new",
+     "got": 226200,
+     "official": 215800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C142",
+     "category": "cap_80d_parents_senior",
+     "regime": "old",
+     "got": 327600,
+     "official": 343198,
+     "first_wrong_step": "taxable_income"
+    },
+    {
+     "case": "C142",
+     "category": "cap_80d_parents_senior",
+     "regime": "new",
+     "got": 210600,
+     "official": 215800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C149",
+     "category": "cap_home_loan",
+     "regime": "old",
+     "got": 148200,
+     "official": 288600,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C149",
+     "category": "cap_home_loan",
+     "regime": "new",
+     "got": 226200,
+     "official": 215800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C156",
+     "category": "hra_received_binds",
+     "regime": "old",
+     "got": 218400,
+     "official": 210600,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C156",
+     "category": "hra_received_binds",
+     "regime": "new",
+     "got": 118300,
+     "official": 130000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C157",
+     "category": "hra_rent_binds",
+     "regime": "old",
+     "got": 212160,
+     "official": 204360,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C157",
+     "category": "hra_rent_binds",
+     "regime": "new",
+     "got": 144300,
+     "official": 130000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C158",
+     "category": "hra_percent_binds",
+     "regime": "old",
+     "got": 167440,
+     "official": 170040,
+     "first_wrong_step": "taxable_income"
+    },
+    {
+     "case": "C158",
+     "category": "hra_percent_binds",
+     "regime": "new",
+     "got": 143000,
+     "official": 130000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C159",
+     "category": "hra_rent_below_10pc",
+     "regime": "old",
+     "got": 241800,
+     "official": 257400,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C159",
+     "category": "hra_rent_below_10pc",
+     "regime": "new",
+     "got": 117000,
+     "official": 130000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C160",
+     "category": "hra_no_rent",
+     "regime": "old",
+     "got": 231400,
+     "official": 257400,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C160",
+     "category": "hra_no_rent",
+     "regime": "new",
+     "got": 132600,
+     "official": 130000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C168",
+     "category": "paise",
+     "regime": "old",
+     "got": 63443,
+     "official": 61883,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C168",
+     "category": "paise",
+     "regime": "new",
+     "got": 27043,
+     "official": 10415,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C202",
+     "category": "realistic_mix",
+     "regime": "old",
+     "got": 1809210,
+     "official": 1379560,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C202",
+     "category": "realistic_mix",
+     "regime": "new",
+     "got": 1868230,
+     "official": 1432402,
+     "first_wrong_step": "slab_tax"
+    }
+   ]
   },
   "c_compiled_raw": {
-   "not_run": "No module named 'project_a.llm.compiled.raw'"
+   "cases": 232,
+   "exact": 232,
+   "exact_95": [
+    0.9837,
+    1.0
+   ],
+   "crashed": 0,
+   "identical_over_10_runs": true,
+   "median_ms": 0.07,
+   "usd_per_1000": 1.5703843339443139e-06,
+   "traceable": 232
   },
   "c_compiled_reviewed": {
-   "not_run": "No module named 'project_a.llm.compiled.fy2024_25'"
+   "cases": 232,
+   "exact": 232,
+   "exact_95": [
+    0.9837,
+    1.0
+   ],
+   "crashed": 0,
+   "identical_over_10_runs": true,
+   "median_ms": 0.069,
+   "usd_per_1000": 1.3196719389838583e-06,
+   "traceable": 232
+  },
+  "a_versus_c_raw": {
+   "random_inputs": 20000,
+   "disagreements": 2128,
+   "largest_gap": 2,
+   "first": {
+    "fy": "2024-25",
+    "age": 58,
+    "gross_salary": 5434079,
+    "basic_da": 2462657,
+    "hra_received": 1141301,
+    "rent_paid": 1195729,
+    "metro": false,
+    "sec80c": 0,
+    "nps_80ccd1b": 30943,
+    "health_self": 0,
+    "health_parents": 26619,
+    "parents_senior": true,
+    "home_loan_interest": 0
+   }
   },
   "a_versus_c": {
-   "not_run": "No module named 'project_a.llm.compiled.fy2024_25'"
+   "random_inputs": 20000,
+   "disagreements": 0,
+   "largest_gap": 0,
+   "first": null
   }
  },
  "2025-26": {
@@ -36,29 +393,404 @@
    ],
    "crashed": 0,
    "identical_over_10_runs": true,
-   "median_ms": 0.166,
-   "usd_per_1000": 4.412212651861892e-06,
+   "median_ms": 0.186,
+   "usd_per_1000": 3.7352909401661966e-06,
    "traceable": 232
   },
   "b_llm_query_time": {
-   "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+   "cases": 21,
+   "exact": 2,
+   "exact_95": [
+    0.0265,
+    0.2891
+   ],
+   "exact_by_regime": 7,
+   "unreadable": 0,
+   "largest_error": 620750,
+   "median_error_when_wrong": 44200,
+   "median_ms": 2530,
+   "slowest_ms": 3806,
+   "usd_per_1000": 1.5749000000000002,
+   "tokens_in": 1590,
+   "tokens_out": 439,
+   "traceable": 0,
+   "model": "gemini-3.5-flash-lite",
+   "wrong": [
+    {
+     "case": "C008",
+     "category": "new_slab_edge",
+     "regime": "old",
+     "got": 122200,
+     "official": 124800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C008",
+     "category": "new_slab_edge",
+     "regime": "new",
+     "got": 83200,
+     "official": 0,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C023",
+     "category": "new_slab_edge_2025",
+     "regime": "old",
+     "got": 335400,
+     "official": 312000,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C023",
+     "category": "new_slab_edge_2025",
+     "regime": "new",
+     "got": 197600,
+     "official": 124800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C069",
+     "category": "age_edge",
+     "regime": "new",
+     "got": 44200,
+     "official": 0,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C077",
+     "category": "rebate_relief",
+     "regime": "old",
+     "got": 201760,
+     "official": 188760,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C077",
+     "category": "rebate_relief",
+     "regime": "new",
+     "got": 104520,
+     "official": 5200,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C103",
+     "category": "surcharge_edge",
+     "regime": "old",
+     "got": 7572500,
+     "official": 6951750,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C103",
+     "category": "surcharge_edge",
+     "regime": "new",
+     "got": 6230250,
+     "official": 6664710,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C125",
+     "category": "cap_80c",
+     "regime": "old",
+     "got": 312000,
+     "official": 304200,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C125",
+     "category": "cap_80c",
+     "regime": "new",
+     "got": 195000,
+     "official": 150800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C129",
+     "category": "cap_nps",
+     "regime": "old",
+     "got": 327600,
+     "official": 335400,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C129",
+     "category": "cap_nps",
+     "regime": "new",
+     "got": 227500,
+     "official": 150800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C139",
+     "category": "cap_80d_self",
+     "regime": "old",
+     "got": 356200,
+     "official": 343200,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C139",
+     "category": "cap_80d_self",
+     "regime": "new",
+     "got": 226200,
+     "official": 150800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C140",
+     "category": "cap_80d_self_senior",
+     "regime": "old",
+     "got": 356200,
+     "official": 340598,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C140",
+     "category": "cap_80d_self_senior",
+     "regime": "new",
+     "got": 210600,
+     "official": 150800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C141",
+     "category": "cap_80d_parents",
+     "regime": "old",
+     "got": 356198,
+     "official": 343200,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C141",
+     "category": "cap_80d_parents",
+     "regime": "new",
+     "got": 227500,
+     "official": 150800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C142",
+     "category": "cap_80d_parents_senior",
+     "regime": "old",
+     "got": 335400,
+     "official": 343198,
+     "first_wrong_step": "taxable_income"
+    },
+    {
+     "case": "C142",
+     "category": "cap_80d_parents_senior",
+     "regime": "new",
+     "got": 210600,
+     "official": 150800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C149",
+     "category": "cap_home_loan",
+     "regime": "new",
+     "got": 215800,
+     "official": 150800,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C156",
+     "category": "hra_received_binds",
+     "regime": "old",
+     "got": 218400,
+     "official": 210600,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C156",
+     "category": "hra_received_binds",
+     "regime": "new",
+     "got": 170300,
+     "official": 97500,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C157",
+     "category": "hra_rent_binds",
+     "regime": "old",
+     "got": 212160,
+     "official": 204360,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C157",
+     "category": "hra_rent_binds",
+     "regime": "new",
+     "got": 191100,
+     "official": 97500,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C158",
+     "category": "hra_percent_binds",
+     "regime": "old",
+     "got": 157560,
+     "official": 170040,
+     "first_wrong_step": "taxable_income"
+    },
+    {
+     "case": "C158",
+     "category": "hra_percent_binds",
+     "regime": "new",
+     "got": 149500,
+     "official": 97500,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C159",
+     "category": "hra_rent_below_10pc",
+     "regime": "old",
+     "got": 231400,
+     "official": 257400,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C159",
+     "category": "hra_rent_below_10pc",
+     "regime": "new",
+     "got": 139100,
+     "official": 97500,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C160",
+     "category": "hra_no_rent",
+     "regime": "old",
+     "got": 241800,
+     "official": 257400,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C160",
+     "category": "hra_no_rent",
+     "regime": "new",
+     "got": 191100,
+     "official": 97500,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C168",
+     "category": "paise",
+     "regime": "old",
+     "got": 62923,
+     "official": 61883,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C202",
+     "category": "realistic_mix",
+     "regime": "old",
+     "got": 1592096,
+     "official": 1379560,
+     "first_wrong_step": "slab_tax"
+    },
+    {
+     "case": "C202",
+     "category": "realistic_mix",
+     "regime": "new",
+     "got": 1615442,
+     "official": 1306562,
+     "first_wrong_step": "slab_tax"
+    }
+   ]
   },
   "c_compiled_raw": {
-   "not_run": "No module named 'project_a.llm.compiled.raw'"
+   "cases": 232,
+   "exact": 232,
+   "exact_95": [
+    0.9837,
+    1.0
+   ],
+   "crashed": 0,
+   "identical_over_10_runs": true,
+   "median_ms": 0.073,
+   "usd_per_1000": 1.4675826041011846e-06,
+   "traceable": 232
   },
   "c_compiled_reviewed": {
-   "not_run": "No module named 'project_a.llm.compiled.fy2025_26'"
+   "cases": 232,
+   "exact": 232,
+   "exact_95": [
+    0.9837,
+    1.0
+   ],
+   "crashed": 0,
+   "identical_over_10_runs": true,
+   "median_ms": 0.054,
+   "usd_per_1000": 1.6944803629202996e-06,
+   "traceable": 232
+  },
+  "a_versus_c_raw": {
+   "random_inputs": 20000,
+   "disagreements": 2128,
+   "largest_gap": 2,
+   "first": {
+    "fy": "2025-26",
+    "age": 58,
+    "gross_salary": 5434079,
+    "basic_da": 2462657,
+    "hra_received": 1141301,
+    "rent_paid": 1195729,
+    "metro": false,
+    "sec80c": 0,
+    "nps_80ccd1b": 30943,
+    "health_self": 0,
+    "health_parents": 26619,
+    "parents_senior": true,
+    "home_loan_interest": 0
+   }
   },
   "a_versus_c": {
-   "not_run": "No module named 'project_a.llm.compiled.fy2025_26'"
+   "random_inputs": 20000,
+   "disagreements": 0,
+   "largest_gap": 0,
+   "first": null
   }
  },
  "stronger_model": {
-  "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+  "cases": 14,
+  "exact": 14,
+  "exact_95": [
+   0.7847,
+   1.0
+  ],
+  "exact_by_regime": 28,
+  "unreadable": 0,
+  "largest_error": 0,
+  "median_error_when_wrong": 0,
+  "median_ms": 61029,
+  "slowest_ms": 148870,
+  "usd_per_1000": 32.51442857142857,
+  "tokens_in": 2297,
+  "tokens_out": 3876,
+  "traceable": 8,
+  "model": "gemini-helium",
+  "wrong": []
  },
- "repeats": {
-  "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
- },
+ "repeats": [
+  {
+   "case": "C077",
+   "category": "rebate_relief",
+   "different_answers": 9,
+   "right_out_of_10": 0
+  },
+  {
+   "case": "C103",
+   "category": "surcharge_edge",
+   "different_answers": 10,
+   "right_out_of_10": 0
+  },
+  {
+   "case": "C202",
+   "category": "realistic_mix",
+   "different_answers": 8,
+   "right_out_of_10": 0
+  }
+ ],
  "parsers": [
   {
    "parser": "rules only",
@@ -292,7 +1024,60 @@
    ]
   },
   {
-   "not_run": "a_parser: response not saved and GEMINI_API_KEY is empty in .env"
+   "parser": "LLM labels, rules decide",
+   "complete_right": 32,
+   "complete_of": 33,
+   "ask_right": 17,
+   "ask_of": 17,
+   "right_95": [
+    0.895,
+    0.9965
+   ],
+   "wrong_with_no_question": 0,
+   "by_style": {
+    "english": [
+     15,
+     15
+    ],
+    "form_like": [
+     1,
+     1
+    ],
+    "casual": [
+     4,
+     4
+    ],
+    "hinglish": [
+     12,
+     12
+    ],
+    "incomplete": [
+     10,
+     10
+    ],
+    "contradictory": [
+     7,
+     7
+    ],
+    "self_correction": [
+     0,
+     1
+    ]
+   },
+   "missed": [
+    {
+     "id": "D50",
+     "style": "self_correction",
+     "got": {
+      "questions": {
+       "gross_salary": "What is your gross salary for the full year, before tax? (Not CTC, which includes employer costs.)"
+      }
+     }
+    }
+   ],
+   "usd_per_1000": 0.619402,
+   "median_ms": 2268,
+   "model": "gemini-3.5-flash-lite"
   }
  ]
 }

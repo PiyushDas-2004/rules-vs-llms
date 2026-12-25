@@ -25,7 +25,9 @@ I wrote both the faults and the detectors, so near-perfect scores prove little. 
 
 {{b_unseen}}
 
-Rules fell furthest, because each one asked a narrow question. "Are the coordinates swapped?" misses a lost minus sign; "are they inside the city?" does not. Version 2 replaces the narrow questions with general ones. Its score is no longer an unseen score, so I report both. The frozen version is still in the repository, and a test fails if anyone edits it.
+**The LLM travelled best, and still cannot run alone.** It caught {{b_unseen_llm}} of the unseen styles, against {{b_unseen_rules_v1}} and {{b_unseen_stats_v1}} for the frozen rules and statistics. But in every check except personal data it also alerted on at least three of four clean batches, and reading rows costs $35 to $47 per million. So the pipeline asks it only about distinct values, where it is cheap, and only about meaning.
+
+**Rules fell furthest**, because each one asked a narrow question. "Are the coordinates swapped?" misses a lost minus sign; "are they inside the city?" does not. Version 2 replaces the narrow questions with general ones. Its score is no longer an unseen score, so I report both. The frozen version is still in the repository, and a test fails if anyone edits it.
 
 The LLM's prompts were also written before the styles. Afterwards I added example values to its batch summary and asked for a reason with each verdict, so its results on damaged columns are slightly flattered.
 
@@ -39,13 +41,15 @@ The LLM's prompts were also written before the styles. Afterwards I added exampl
 
 ## 4. The hybrid pipeline
 
-**End to end it catches {{b_seen_with}} of the damaged batches I designed and {{b_unseen_with}} of the unseen ones, for {{b_cost_per_million}} per million rows.** Without the LLM the unseen figure is {{b_unseen_without}}, and {{b_clean_without}} clean batches alert instead of {{b_clean_with}}.
+**End to end it catches {{b_seen_with}} of the damaged batches I designed and {{b_unseen_with}} of the unseen ones, for {{b_cost_per_million}} per million rows.** Without the LLM the unseen figure is {{b_unseen_without}}. Of the clean batches, {{b_clean_with}} alert with the LLM and {{b_clean_without}} without it.
 
 {{b_pipeline}}
 
 {{b_quiet}}
 
-"No LLM" is the same pipeline with the LLM switched off, so the difference is what the LLM is worth: it matters for free text and unfamiliar categories, and nowhere else.
+"No LLM" is the same pipeline with the LLM switched off, so the difference is what the LLM is worth. It matters for free text and for junk in an unfamiliar category, and nowhere else. It has a price too: on the faults I designed, the local checks it replaces (complaint type against descriptor, and resolution text against status) find more of the damaged rows. The next version should run both.
+
+**An LLM needs the customer's history.** At first it alerted on every clean batch. By meaning it was right: the city closes requests whose text says "will be repaired within 30 days". But the city always does that. The LLM called {{b_usual_called}} of the {{b_usual_texts}} texts from the reference weeks contradictions. Wording that was already usual there now raises nothing. I added this after seeing the result, so the clean-batch figure is slightly flattered.
 
 **How the LLM is used matters more than which one.** A year of the whole city holds {{b_rows}} rows but only {{b_texts}} different pairs of status and text, and {{b_pairs}} pairs of complaint and descriptor. The pipeline therefore asks about each *value* once and remembers the verdict. That costs {{b_llm_year}} for the year. Reading every row instead would cost {{b_llm_every_row_day}} for a single day at the scale below.
 

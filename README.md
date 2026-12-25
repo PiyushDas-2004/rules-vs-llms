@@ -7,10 +7,10 @@ Two projects, one question: where does an LLM earn its place?
 | **A. Tax advisor** | all arithmetic, every decision to ask a question, the explanation | labels the numbers in a message; drafts a second, independent copy of next year's rules |
 | **B. Data quality** | nine of the twelve checks, on every row | judges each *new* text and category pair, once |
 
-- **Tax:** the rules match the Income Tax Department's calculator to the rupee in 232 of 232 cases, for both years. Gemini, given the same rules as text, got **not run**.
-- **Plain language:** rules alone give 12 of 50 people a wrong answer without asking. With an LLM labelling and code checking, **not run**.
-- **Data quality:** my rules caught almost every fault I had designed. On 37 fault styles written after they were frozen, they caught 34%. That test decided where the LLM belongs.
-- **Cost:** 3.2 million rows hold only 919 different status and text pairs, so the LLM reads values, not rows: **not run** for the whole year.
+- **Tax:** the rules match the Income Tax Department's calculator to the rupee in 232 of 232 cases, for both years. Given the same rules as text, Gemini Flash-Lite got 2 of 21. The stronger Gemini Helium got 14 of 14, but takes about 61 s per answer and costs $32.51 per 1,000.
+- **Plain language:** rules alone give 12 of 50 people a wrong answer without asking. With an LLM labelling and code checking, 0.
+- **Data quality:** my rules caught almost every fault I had designed. On 37 fault styles written after they were frozen, they caught 33%. That test decided where the LLM belongs: the final pipeline catches 91% of them, or 74% without the LLM (its rules were improved after seeing those faults).
+- **Cost:** 3.2 million rows hold only 919 different status and text pairs, so the LLM reads values, not rows: $0.062 for the whole year.
 
 ## Run it
 
@@ -23,7 +23,7 @@ pip install -r requirements.txt
 python run_all.py
 ```
 
-`run_all.py` runs the tests, reproduces every number and rewrites these documents. It needs no API key, because every Gemini answer is saved in `results/llm_cache`, and no download, because the 22 MB data sample is included. It takes about 20 minutes. `python run_all.py --quick` covers the tests and Project A in about a minute.
+`run_all.py` runs the tests, reproduces every number and rewrites these documents. It needs no API key, because every Gemini answer is saved in `results/llm_cache`, and no download, because the 22 MB data sample is included. It takes about half an hour. `python run_all.py --quick` covers the tests and Project A in about a minute.
 
 On Windows, use a short folder such as `C:\work`, because some packages have very long file paths.
 
@@ -47,7 +47,7 @@ python -m project_a.advise "Meri salary 85k per month hai, age 29, no investment
 | The law, as data with a clause on every number | `project_a/rules/` |
 | The tax engine | `project_a/engine/rules_engine.py` |
 | The parser: LLM labels, code decides | `project_a/parser/parse.py` |
-| The LLM-compiled rules, raw and reviewed | `project_a/llm/compiled/` |
+| The LLM-compiled rules, as written and corrected, and what is still to be reviewed | `project_a/llm/compiled/` |
 | The three detector families | `project_b/detectors/` |
 | Fault styles the detectors had never seen | `project_b/unseen.py` |
 | The shipped pipeline | `project_b/pipeline/hybrid.py` |

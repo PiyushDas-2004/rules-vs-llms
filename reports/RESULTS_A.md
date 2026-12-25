@@ -8,13 +8,15 @@ Salary income, resident individuals, FY 2024-25 (AY 2025-26) and then FY 2025-26
 
 **Answer key.** All 232 cases, not only the 30 asked for, were run through the Income Tax Department's own calculator, for both regimes and both years. They cover 21 categories, with cases just below, on and just above every threshold. That calculator takes salary *after* the HRA exemption, so I checked the HRA formula separately on the department's HRA calculator (all 54 combinations in the test set agree).
 
-**Sample for the LLM.** (b) ran on 21 cases, one from each category, to stay inside the free tier. Its lines count as traced only if every rupee sits under the same clause as in the reviewed working.
+**Sample for the LLM.** (b) ran on 21 cases, one from each category, to stay inside the free tier. Its lines count as traced only if every rupee sits under the same clause as in the hand-written rules.
 
 **Where the LLM goes wrong.** In {{a_llm_slab_wrong}} wrong answers the taxable income was still right, and the first wrong figure was the tax on the slabs. The model applies the law correctly and then fails at the addition, which is the part a computer does best.
 
-**Is the model simply too small?** A stronger one, {{a_strong_model}}, got {{a_strong_exact}} on the same 21 cases, at {{a_strong_cost}} per 1,000 requests and {{a_strong_seconds}} each.
+**The same question ten times.** On three inputs the small model gave {{a_repeat_answers}} different answers in ten runs, and {{a_repeat_right}} were right. Google has deprecated the temperature setting for these models, so no switch makes them repeatable.
 
-**What the review of (c) found.** As written, both of Gemini's modules matched every official answer. On 20,000 random people, though, they differed from my rules {{a_raw_disagreements}} times, by at most {{a_raw_gap}}. The cause was my own rule text: the department's HRA calculator drops the paise of the exemption, and I had not said so. One line was corrected in each module, and now {{a_disagreements}} differ. The 232 official cases could not have shown this, because none of them has a fractional exemption.
+**Is the model simply too small?** Yes. The strongest model on the free tier, {{a_strong_model}}, got {{a_strong_exact}} of these cases right before its daily limit ended the test. But each answer took about {{a_strong_seconds}}, and 1,000 of them cost {{a_strong_cost}}. The rules are right as well, in {{a_ms}}, for almost nothing. So the question is not whether an LLM *can* calculate this tax, but why anyone should pay one to.
+
+**What checking (c) against (a) found.** As written, both of Gemini's modules matched every official answer. On 20,000 random people, though, they differed from my rules {{a_raw_disagreements}} times, by at most {{a_raw_gap}}. The cause was my own rule text: the department's HRA calculator drops the paise of the exemption, and I had not said so. One line was corrected in each module, and now {{a_disagreements}} differ. The 232 official cases could not have shown this, because none of them has a fractional exemption.
 
 **What the check cannot show.** In 60 of the 232 cases the figure was capped before it was entered, because the calculator drops a claim that is over the limit instead of capping it. For 80D it tests only the ₹1,00,000 total, so the split of ₹25,000 or ₹50,000 by age rests on section 80D(2), not on the calculator.
 
@@ -43,7 +45,11 @@ To see what breaks, I then left out one part of the change at a time.
 
 {{a_law_change_compiled}}
 
-**Every failure in the hand-written version was silent.** No partial update raised an error. Each one returned a normal-looking, wrong tax. Only the official answer key noticed.
+**Every failure was silent, in all three versions.** Each returned a normal-looking, wrong tax, and only the official answer key noticed.
+
+- **(a)** No partial update raised an error.
+- **(b)** The prompt names the tax year and asks for a warning if the rules do not fit it. Given last year's text, the small model warned in {{a_old_text_warned}} cases. It was wrong even with the correct text, so its answers cannot show whether the text is up to date.
+- **(c)** Last year's module ran without complaint and was wrong in {{a_old_module_wrong}} cases. Recompiling fixed it, but the model rewrote the module: {{a_module_lines}} changed lines to review, against {{a_yaml_lines}} in the YAML. That is why the YAML is the source and the compiled copy is the check.
 
 **The most useful finding was in the law, not in the code.** The Budget of March 2025 moved the new slabs into a new clause (iii) of section 115BAC(1A), but the ₹75,000 standard deduction in section 16(ia) still pointed at clause (ii) only. Read literally, the deduction for FY 2025-26 had fallen back to ₹50,000. Parliament repaired that on 21 August 2025, with effect from 1 April 2025 (Act 29 of 2025, section 3). An advisor that encoded the Budget faithfully and stopped there would be wrong in {{a_march_wrong}} of 232 cases.
 
@@ -66,7 +72,7 @@ message ──► LLM labels amounts ──► code checks quotes, does sums ─
 | Write next year's rules | **Hybrid** | A person writes the YAML and an LLM independently compiles the same law. They must agree on 20,000 random people (now: {{a_disagreements}} disagreements). |
 | Release a new year | **Rule and person** | Blocked until all official answers match and a reviewer signs. |
 
-**Cost and load.** Tax arithmetic is free in practice: one core handles thousands of requests a second. The only running cost is reading messages, {{a_parser_cost}} per 1,000. At three messages each, 100,000 users cost about {{a_season_cost}} a season. Asking an LLM for the tax as well would add {{a_llm_cost}} per 1,000 requests, {{a_llm_seconds}} of waiting, and wrong answers.
+**Cost and load.** Tax arithmetic is free in practice: one core handles thousands of requests a second. The only running cost is reading messages, {{a_parser_cost}} per 1,000. At three messages each, 100,000 users cost about {{a_season_cost}} a season. Asking the small LLM for the tax as well would add {{a_llm_cost}} per 1,000 requests, {{a_llm_seconds}} of waiting, and mostly wrong answers. The strong one would add {{a_strong_cost}} and about {{a_strong_seconds}}.
 
 **When something fails.** If the LLM is down, the form still works, because the tax never needs it. If its answer is unreadable or misquotes a number, the user gets a question. If a year has no rules file, the engine refuses rather than using last year's.
 

@@ -74,14 +74,69 @@
   }
  },
  "b_llm_query_time": {
-  "not_run": "a_query_time: response not saved and GEMINI_API_KEY is empty in .env"
+  "rule text updated": {
+   "wrong": 6,
+   "of": 6,
+   "raised_an_error": 0,
+   "warned": 1,
+   "largest_overcharge": 99320,
+   "largest_undercharge": 0
+  },
+  "rule text not updated": {
+   "wrong": 6,
+   "of": 6,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 89180,
+   "largest_undercharge": 0
+  },
+  "marginal relief left out (as on the department's help page)": {
+   "wrong": 6,
+   "of": 6,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 93600,
+   "largest_undercharge": 0
+  },
+  "Budget exactly as enacted in March 2025 (standard deduction not carried over)": {
+   "wrong": 6,
+   "of": 6,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 99580,
+   "largest_undercharge": 0
+  }
  },
  "c_llm_compiled": {
-  "not_run": "No module named 'project_a.llm.compiled.fy2024_25'"
+  "last year's module still in use": {
+   "wrong": 191,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 143000,
+   "largest_undercharge": 0
+  },
+  "recompiled, as written": {
+   "wrong": 0,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 0,
+   "largest_undercharge": 0
+  },
+  "recompiled, corrected": {
+   "wrong": 0,
+   "of": 232,
+   "raised_an_error": 0,
+   "warned": 0,
+   "largest_overcharge": 0,
+   "largest_undercharge": 0
+  }
  },
  "effort": {
-  "seconds_to_recheck_all_cases": 0.04,
+  "seconds_to_recheck_all_cases": 0.06,
   "a_lines_changed": 16,
-  "b_lines_changed": 9
+  "b_lines_changed": 9,
+  "c_lines_changed": 265
  }
 }
